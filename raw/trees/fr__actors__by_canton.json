@@ -18782,6 +18782,36 @@
                     "type": "financing_category",
                     "children": [
                       {
+                        "id": 35,
+                        "label": "29.11.2026 Oui à des impôts fédéraux équitables pour les couples mariés – Pour enfin en finir avec la discrimination du mariage !",
+                        "type": "campaign_financing",
+                        "children": [
+                          {
+                            "id": 624,
+                            "label": "Rejet de l'objet de la votation populaire",
+                            "type": "campaign",
+                            "children": [
+                              {
+                                "id": 127,
+                                "label": "Déclaration des recettes budgétées",
+                                "type": "form",
+                                "campaign_id": 624,
+                                "download_path": "/api/frontend/latest/fr/downloads/campaigns/624/forms/127",
+                                "children": []
+                              },
+                              {
+                                "id": 128,
+                                "label": "Déclaration de libéralités supérieures à 15 000 francs",
+                                "type": "form",
+                                "campaign_id": 624,
+                                "download_path": "/api/frontend/latest/fr/downloads/campaigns/624/forms/128",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
                         "id": 1,
                         "label": "22.10.2023 Élections au Conseil national 2023",
                         "type": "campaign_financing",
@@ -23084,6 +23114,28 @@
                     "type": "financing_category",
                     "children": [
                       {
+                        "id": 33,
+                        "label": "29.11.2026 Arrêté fédéral du 19 juin 2026 sur le financement additionnel de l’AVS par le biais d’un relèvement de la TVA",
+                        "type": "campaign_financing",
+                        "children": [
+                          {
+                            "id": 625,
+                            "label": "Rejet de l'objet de la votation populaire",
+                            "type": "campaign",
+                            "children": [
+                              {
+                                "id": 119,
+                                "label": "Déclaration des recettes budgétées",
+                                "type": "form",
+                                "campaign_id": 625,
+                                "download_path": "/api/frontend/latest/fr/downloads/campaigns/625/forms/119",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
                         "id": 15,
                         "label": "24.11.2024 Modification du 22 décembre 2023 de la loi fédérale sur l’assurance-maladie (financement uniforme des prestations)",
                         "type": "campaign_financing",
@@ -25023,6 +25075,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "e432ea918bb17f75c5f7a04d8ef2ba0135cbe4bccbf2e2718630183824cea3e0"
+    "data_checksum_sha256": "2987f0efd84ad58aad2cb2c85b3fbc9656902cd1f4d2b4f251fa72fc9e8ce6b7"
   }
 }

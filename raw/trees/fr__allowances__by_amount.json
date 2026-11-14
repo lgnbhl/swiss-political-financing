@@ -148,6 +148,12 @@
                 "type": "budget",
                 "children": [
                   {
+                    "id": 4681,
+                    "label": "CHF 150'000.00, Donateur/trice: Mülller-Möhl Carolina, Acteur/trice: FDP.Die Liberalen Frauen Schweiz, Bern",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
                     "id": 4631,
                     "label": "CHF 50'000.00, Donateur/trice: FDP.Die Liberalen, Acteur/trice: JA zur Individualbesteuerung, Bern",
                     "type": "allowance",
@@ -12993,6 +12999,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "46c5999b7a3bd67c80a432d54a40da2e7d6b3d9463b7a0ce05b9d82daf5efe26"
+    "data_checksum_sha256": "609b8d83448f9027eb970894cbd24d850c37d5b659f3b3c3fb6ae85e29ef97cc"
   }
 }

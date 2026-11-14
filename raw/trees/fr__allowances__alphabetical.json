@@ -169,6 +169,19 @@
                 "type": "budget",
                 "children": [
                   {
+                    "id": 0,
+                    "label": "personne physique",
+                    "type": "donor",
+                    "children": [
+                      {
+                        "id": 4681,
+                        "label": "Donateur/trice: Mülller-Möhl Carolina, Acteur/trice: FDP.Die Liberalen Frauen Schweiz, Bern",
+                        "type": "allowance",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
                     "id": 1,
                     "label": "personne morale ou société de personnes",
                     "type": "donor",
@@ -13630,6 +13643,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "98ed8749b4be4fa77061bd2666af14303921fb840f56c60318c9397504e6af0c"
+    "data_checksum_sha256": "fec392b14ef01b98c1e7bcea5aea6bea1d116477d8dad7b2e1ffb5a46bff3d13"
   }
 }

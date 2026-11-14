@@ -18666,6 +18666,36 @@
                     "type": "financing_category",
                     "children": [
                       {
+                        "id": 35,
+                        "label": "29.11.2026 Ja zu fairen Bundessteuern auch für Ehepaare – Diskriminierung der Ehe endlich abschaffen!",
+                        "type": "campaign_financing",
+                        "children": [
+                          {
+                            "id": 624,
+                            "label": "Ablehnung der Abstimmungsvorlage",
+                            "type": "campaign",
+                            "children": [
+                              {
+                                "id": 127,
+                                "label": "Offenlegung der budgetierten Einnahmen",
+                                "type": "form",
+                                "campaign_id": 624,
+                                "download_path": "/api/frontend/latest/de/downloads/campaigns/624/forms/127",
+                                "children": []
+                              },
+                              {
+                                "id": 128,
+                                "label": "Offenlegung von Zuwendungen über 15 000 Franken",
+                                "type": "form",
+                                "campaign_id": 624,
+                                "download_path": "/api/frontend/latest/de/downloads/campaigns/624/forms/128",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
                         "id": 1,
                         "label": "22.10.2023 Nationalratswahlen 2023",
                         "type": "campaign_financing",
@@ -22880,6 +22910,28 @@
                     "type": "financing_category",
                     "children": [
                       {
+                        "id": 33,
+                        "label": "29.11.2026 Bundesbeschluss vom 19. Juni 2026 über die Zusatzfinanzierung der AHV durch eine Erhöhung der Mehrwertsteuer",
+                        "type": "campaign_financing",
+                        "children": [
+                          {
+                            "id": 625,
+                            "label": "Ablehnung der Abstimmungsvorlage",
+                            "type": "campaign",
+                            "children": [
+                              {
+                                "id": 119,
+                                "label": "Offenlegung der budgetierten Einnahmen",
+                                "type": "form",
+                                "campaign_id": 625,
+                                "download_path": "/api/frontend/latest/de/downloads/campaigns/625/forms/119",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
                         "id": 15,
                         "label": "24.11.2024 Änderung vom 22. Dezember 2023 des Bundesgesetzes über die Krankenversicherung (Einheitliche Finanzierung der Leistungen)",
                         "type": "campaign_financing",
@@ -25023,6 +25075,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "00f1fd4624ed1c8c19795c964f8a7a454f2f261a09d91f2c8035873a7391b0c2"
+    "data_checksum_sha256": "447128890779fef0cb38d5009469847f0caf8dec3653dccb66d446e4e220d8a5"
   }
 }

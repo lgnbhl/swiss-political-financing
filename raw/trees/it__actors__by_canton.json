@@ -18942,6 +18942,36 @@
                     "type": "financing_category",
                     "children": [
                       {
+                        "id": 35,
+                        "label": "29.11.2026 Sì a imposte federali eque anche per i coniugi – Basta con la discriminazione del matrimonio!",
+                        "type": "campaign_financing",
+                        "children": [
+                          {
+                            "id": 624,
+                            "label": "Rifiuto dell'oggetto della votazione popolare",
+                            "type": "campaign",
+                            "children": [
+                              {
+                                "id": 127,
+                                "label": "Comunicazione delle entrate preventivate",
+                                "type": "form",
+                                "campaign_id": 624,
+                                "download_path": "/api/frontend/latest/it/downloads/campaigns/624/forms/127",
+                                "children": []
+                              },
+                              {
+                                "id": 128,
+                                "label": "Comunicazione di liberalità superiori a 15 000 franchi",
+                                "type": "form",
+                                "campaign_id": 624,
+                                "download_path": "/api/frontend/latest/it/downloads/campaigns/624/forms/128",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
                         "id": 1,
                         "label": "22.10.2023 Elezioni del Consiglio nazionale 2023",
                         "type": "campaign_financing",
@@ -21632,6 +21662,28 @@
                     "label": "Finanziamento della campagna elettorale",
                     "type": "financing_category",
                     "children": [
+                      {
+                        "id": 33,
+                        "label": "29.11.2026 Decreto federale del 19 giugno 2026 sul finanziamento supplementare dell’AVS mediante l’aumento dell’imposta sul valore aggiunto",
+                        "type": "campaign_financing",
+                        "children": [
+                          {
+                            "id": 625,
+                            "label": "Rifiuto dell'oggetto della votazione popolare",
+                            "type": "campaign",
+                            "children": [
+                              {
+                                "id": 119,
+                                "label": "Comunicazione delle entrate preventivate",
+                                "type": "form",
+                                "campaign_id": 625,
+                                "download_path": "/api/frontend/latest/it/downloads/campaigns/625/forms/119",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
                       {
                         "id": 15,
                         "label": "24.11.2024 Modifica del 22 dicembre 2023 della legge federale sull’assicurazione malattie (Finanziamento uniforme delle prestazioni)",
@@ -25023,6 +25075,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "16dbd4962299ee8eb28dde6e45e459f93fedaa482a051c5dec5ac4e2b2c3e811"
+    "data_checksum_sha256": "1426e4fe823f41aff78c0599f4c1b296527dd898f18f08a60b0095e9394a4610"
   }
 }
