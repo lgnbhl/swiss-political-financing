@@ -238,13 +238,19 @@
                         "children": []
                       },
                       {
-                        "id": 4633,
+                        "id": 4682,
                         "label": "Zuwender/in: Gruppe für eine Schweiz ohne Armee, Akteur/in: Kriegsmaterial-Referendum, Zürich",
                         "type": "allowance",
                         "children": []
                       },
                       {
-                        "id": 4634,
+                        "id": 4684,
+                        "label": "Zuwender/in: Gruppe für eine Schweiz ohne Armee, Akteur/in: Kriegsmaterial-Referendum, Zürich",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4683,
                         "label": "Zuwender/in: Gruppe für eine Schweiz ohne Armee (GSoA), Akteur/in: Kriegsmaterial-Referendum, Zürich",
                         "type": "allowance",
                         "children": []
@@ -13643,6 +13649,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "1108800fc67d575cf618b2547689320fccfd7a05d54a7b409002e9216ea5fc48"
+    "data_checksum_sha256": "b1379b92fa13c7c2e799ced3a3332835ea47e6d019ee31865879dce2a4ae203e"
   }
 }

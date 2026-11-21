@@ -8463,7 +8463,7 @@
           },
           {
             "id": 93,
-            "label": "Jeunesse Socialiste Suisse, Bern",
+            "label": "Jeunesse Socialiste Suisse, Berne",
             "type": "actor",
             "children": [
               {
@@ -10920,6 +10920,14 @@
                             "type": "form",
                             "campaign_id": 600,
                             "download_path": "/api/frontend/latest/fr/downloads/campaigns/600/forms/111",
+                            "children": []
+                          },
+                          {
+                            "id": 117,
+                            "label": "Déclaration du décompte final des recettes",
+                            "type": "form",
+                            "campaign_id": 600,
+                            "download_path": "/api/frontend/latest/fr/downloads/campaigns/600/forms/117",
                             "children": []
                           }
                         ]
@@ -24641,6 +24649,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "7b3ecfde6a3cbe581d4ecd78a3476f00784b655706ac67a8307fff24de5824f0"
+    "data_checksum_sha256": "d3600aba694a0d4fcbb8a39d650f7490535213cc588f6e2e40bec7fa9ffaa8fd"
   }
 }

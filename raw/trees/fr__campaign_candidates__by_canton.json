@@ -15215,7 +15215,7 @@
                       },
                       {
                         "id": 24,
-                        "label": "Nationale Wahlen 2023 JUSO Schweiz (dans toute la Suisse, Parti socialiste suisse), Acteur/trice: Jeunesse Socialiste Suisse, Bern",
+                        "label": "Nationale Wahlen 2023 JUSO Schweiz (dans toute la Suisse, Parti socialiste suisse), Acteur/trice: Jeunesse Socialiste Suisse, Berne",
                         "type": "campaign",
                         "children": [
                           {
@@ -15663,7 +15663,7 @@
                       },
                       {
                         "id": 24,
-                        "label": "Nationale Wahlen 2023 JUSO Schweiz (dans toute la Suisse, Parti socialiste suisse), Acteur/trice: Jeunesse Socialiste Suisse, Bern",
+                        "label": "Nationale Wahlen 2023 JUSO Schweiz (dans toute la Suisse, Parti socialiste suisse), Acteur/trice: Jeunesse Socialiste Suisse, Berne",
                         "type": "campaign",
                         "children": [
                           {
@@ -15916,6 +15916,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "0ac237b6fef4d5b6d12e66072f866490a1c3f6a245ac364d772671c03bc3a2e8"
+    "data_checksum_sha256": "8aab90b8ba792f3ef5efcbc33259fd99b4698c3dc3cf21df85b1e197da967146"
   }
 }

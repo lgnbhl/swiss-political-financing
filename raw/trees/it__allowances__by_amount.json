@@ -210,7 +210,13 @@
                     "children": []
                   },
                   {
-                    "id": 4633,
+                    "id": 4684,
+                    "label": "CHF 72'000.00, Donatore/trice: Gruppe für eine Schweiz ohne Armee, Attore/trice: Referendum sul materiale bellico, Zurigo",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4682,
                     "label": "CHF 40'000.00, Donatore/trice: Gruppe für eine Schweiz ohne Armee, Attore/trice: Referendum sul materiale bellico, Zurigo",
                     "type": "allowance",
                     "children": []
@@ -222,7 +228,7 @@
                     "children": []
                   },
                   {
-                    "id": 4634,
+                    "id": 4683,
                     "label": "CHF 18'000.00, Donatore/trice: Gruppe für eine Schweiz ohne Armee (GSoA), Attore/trice: Referendum sul materiale bellico, Zurigo",
                     "type": "allowance",
                     "children": []
@@ -2257,7 +2263,7 @@
                   },
                   {
                     "id": 3407,
-                    "label": "CHF 45'000.00, Donatore/trice: Sozialdemokratische Partei der Schweiz, Attore/trice: Gioventù Socialista Svizzera, Bern",
+                    "label": "CHF 45'000.00, Donatore/trice: Sozialdemokratische Partei der Schweiz, Attore/trice: Gioventù Socialista Svizzera, Berna",
                     "type": "allowance",
                     "children": []
                   },
@@ -2305,7 +2311,7 @@
                   },
                   {
                     "id": 3408,
-                    "label": "CHF 16'205.00, Donatore/trice: Weber Beat, Attore/trice: Gioventù Socialista Svizzera, Bern",
+                    "label": "CHF 16'205.00, Donatore/trice: Weber Beat, Attore/trice: Gioventù Socialista Svizzera, Berna",
                     "type": "allowance",
                     "children": []
                   },
@@ -2384,7 +2390,7 @@
                   },
                   {
                     "id": 3803,
-                    "label": "CHF 45'000.00, Donatore/trice: Sozialdemokratische Partei der Schweiz, Attore/trice: Gioventù Socialista Svizzera, Bern",
+                    "label": "CHF 45'000.00, Donatore/trice: Sozialdemokratische Partei der Schweiz, Attore/trice: Gioventù Socialista Svizzera, Berna",
                     "type": "allowance",
                     "children": []
                   },
@@ -2396,7 +2402,7 @@
                   },
                   {
                     "id": 3804,
-                    "label": "CHF 26'205.00, Donatore/trice: Weber Beat Kaspar, Attore/trice: Gioventù Socialista Svizzera, Bern",
+                    "label": "CHF 26'205.00, Donatore/trice: Weber Beat Kaspar, Attore/trice: Gioventù Socialista Svizzera, Berna",
                     "type": "allowance",
                     "children": []
                   },
@@ -12999,6 +13005,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "1d7f600cbf0d0379c5c254e936ed90afee79586cfbd6abe06728287fb1e572f3"
+    "data_checksum_sha256": "f11e01e80b18d9bbc4fbf5a353a987468a701973b6a556f99f3bcb445095e76a"
   }
 }

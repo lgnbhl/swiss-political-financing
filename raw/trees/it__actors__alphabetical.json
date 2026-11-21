@@ -5758,7 +5758,7 @@
           },
           {
             "id": 93,
-            "label": "Gioventù Socialista Svizzera, Bern",
+            "label": "Gioventù Socialista Svizzera, Berna",
             "type": "actor",
             "children": [
               {
@@ -10634,6 +10634,14 @@
                             "type": "form",
                             "campaign_id": 600,
                             "download_path": "/api/frontend/latest/it/downloads/campaigns/600/forms/111",
+                            "children": []
+                          },
+                          {
+                            "id": 117,
+                            "label": "Comunicazione del conto finale delle entrate",
+                            "type": "form",
+                            "campaign_id": 600,
+                            "download_path": "/api/frontend/latest/it/downloads/campaigns/600/forms/117",
                             "children": []
                           }
                         ]
@@ -24641,6 +24649,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "5d60d533bfc6954ff36200dffddb83fe6d0babc9b6bae91bdac5abb5b8beb21a"
+    "data_checksum_sha256": "68fa010a00c72c341c01099e008dfcb7a3efdd425f6db987e16b7df8a7157076"
   }
 }

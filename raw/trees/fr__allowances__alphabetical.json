@@ -238,13 +238,19 @@
                         "children": []
                       },
                       {
-                        "id": 4633,
+                        "id": 4682,
                         "label": "Donateur/trice: Gruppe für eine Schweiz ohne Armee, Acteur/trice: Référendum sur le matériel de guerre, Zurich",
                         "type": "allowance",
                         "children": []
                       },
                       {
-                        "id": 4634,
+                        "id": 4684,
+                        "label": "Donateur/trice: Gruppe für eine Schweiz ohne Armee, Acteur/trice: Référendum sur le matériel de guerre, Zurich",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4683,
                         "label": "Donateur/trice: Gruppe für eine Schweiz ohne Armee (GSoA), Acteur/trice: Référendum sur le matériel de guerre, Zurich",
                         "type": "allowance",
                         "children": []
@@ -2491,7 +2497,7 @@
                       },
                       {
                         "id": 3408,
-                        "label": "Donateur/trice: Weber Beat, Acteur/trice: Jeunesse Socialiste Suisse, Bern",
+                        "label": "Donateur/trice: Weber Beat, Acteur/trice: Jeunesse Socialiste Suisse, Berne",
                         "type": "allowance",
                         "children": []
                       }
@@ -2588,7 +2594,7 @@
                       },
                       {
                         "id": 3407,
-                        "label": "Donateur/trice: Sozialdemokratische Partei der Schweiz, Acteur/trice: Jeunesse Socialiste Suisse, Bern",
+                        "label": "Donateur/trice: Sozialdemokratische Partei der Schweiz, Acteur/trice: Jeunesse Socialiste Suisse, Berne",
                         "type": "allowance",
                         "children": []
                       },
@@ -2632,7 +2638,7 @@
                       },
                       {
                         "id": 3804,
-                        "label": "Donateur/trice: Weber Beat Kaspar, Acteur/trice: Jeunesse Socialiste Suisse, Bern",
+                        "label": "Donateur/trice: Weber Beat Kaspar, Acteur/trice: Jeunesse Socialiste Suisse, Berne",
                         "type": "allowance",
                         "children": []
                       }
@@ -2735,7 +2741,7 @@
                       },
                       {
                         "id": 3803,
-                        "label": "Donateur/trice: Sozialdemokratische Partei der Schweiz, Acteur/trice: Jeunesse Socialiste Suisse, Bern",
+                        "label": "Donateur/trice: Sozialdemokratische Partei der Schweiz, Acteur/trice: Jeunesse Socialiste Suisse, Berne",
                         "type": "allowance",
                         "children": []
                       },
@@ -13643,6 +13649,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "fec392b14ef01b98c1e7bcea5aea6bea1d116477d8dad7b2e1ffb5a46bff3d13"
+    "data_checksum_sha256": "ba876ef6250e4cf76f7266c860338953beb72e7194987430c57bf09eabf5e8dd"
   }
 }

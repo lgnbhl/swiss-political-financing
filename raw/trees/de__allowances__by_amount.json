@@ -210,7 +210,13 @@
                     "children": []
                   },
                   {
-                    "id": 4633,
+                    "id": 4684,
+                    "label": "CHF 72'000.00, Zuwender/in: Gruppe für eine Schweiz ohne Armee, Akteur/in: Kriegsmaterial-Referendum, Zürich",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4682,
                     "label": "CHF 40'000.00, Zuwender/in: Gruppe für eine Schweiz ohne Armee, Akteur/in: Kriegsmaterial-Referendum, Zürich",
                     "type": "allowance",
                     "children": []
@@ -222,7 +228,7 @@
                     "children": []
                   },
                   {
-                    "id": 4634,
+                    "id": 4683,
                     "label": "CHF 18'000.00, Zuwender/in: Gruppe für eine Schweiz ohne Armee (GSoA), Akteur/in: Kriegsmaterial-Referendum, Zürich",
                     "type": "allowance",
                     "children": []
@@ -12999,6 +13005,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "b1c9a16100399bcad8c8d140ed411efe49f98895ab4c2e1214ab6decf43c5c57"
+    "data_checksum_sha256": "99352f9cdd90109b2081f8fce291989e333f7595d3bc90d12235ef8d48be5ea7"
   }
 }

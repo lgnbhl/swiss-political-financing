@@ -21230,6 +21230,14 @@
                                 "campaign_id": 600,
                                 "download_path": "/api/frontend/latest/de/downloads/campaigns/600/forms/111",
                                 "children": []
+                              },
+                              {
+                                "id": 117,
+                                "label": "Offenlegung der Schlussrechnung über die Einnahmen",
+                                "type": "form",
+                                "campaign_id": 600,
+                                "download_path": "/api/frontend/latest/de/downloads/campaigns/600/forms/117",
+                                "children": []
                               }
                             ]
                           }
@@ -25075,6 +25083,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "447128890779fef0cb38d5009469847f0caf8dec3653dccb66d446e4e220d8a5"
+    "data_checksum_sha256": "daf0ff2306f1e2cf3a907557f64c7aebce3604a94b869e540b755b16698716e9"
   }
 }
