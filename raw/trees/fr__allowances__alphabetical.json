@@ -232,7 +232,7 @@
                         "children": []
                       },
                       {
-                        "id": 4628,
+                        "id": 4706,
                         "label": "Donateur/trice: economiesuisse, Acteur/trice: Allianz Sicherheit Schweiz, Zürich",
                         "type": "allowance",
                         "children": []
@@ -262,13 +262,19 @@
                         "children": []
                       },
                       {
-                        "id": 4627,
+                        "id": 4705,
                         "label": "Donateur/trice: Swissmem, Acteur/trice: Allianz Sicherheit Schweiz, Zürich",
                         "type": "allowance",
                         "children": []
                       },
                       {
-                        "id": 4636,
+                        "id": 4709,
+                        "label": "Donateur/trice: Swissmem, Acteur/trice: Allianz Sicherheit Schweiz, Zürich",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4707,
                         "label": "Donateur/trice: Zürcher Handelskammer, Acteur/trice: Allianz Sicherheit Schweiz, Zürich",
                         "type": "allowance",
                         "children": []
@@ -13649,6 +13655,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "ba876ef6250e4cf76f7266c860338953beb72e7194987430c57bf09eabf5e8dd"
+    "data_checksum_sha256": "7de751d75e509e75a89e571431ffd4d91e230d3fdfb994ce6fec61f8d841722d"
   }
 }

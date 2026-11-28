@@ -22172,6 +22172,14 @@
                                 "campaign_id": 603,
                                 "download_path": "/api/frontend/latest/fr/downloads/campaigns/603/forms/111",
                                 "children": []
+                              },
+                              {
+                                "id": 117,
+                                "label": "Déclaration du décompte final des recettes",
+                                "type": "form",
+                                "campaign_id": 603,
+                                "download_path": "/api/frontend/latest/fr/downloads/campaigns/603/forms/117",
+                                "children": []
                               }
                             ]
                           }
@@ -25083,6 +25091,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "351f5c471efd437a4284fbf5aad64d38b9396046da342114779c67ee86f25283"
+    "data_checksum_sha256": "6bb5e7728228b0c42cd031784e181c91966b4b9bab079669de033b5e4679ebff"
   }
 }

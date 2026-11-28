@@ -186,7 +186,7 @@
                 "type": "budget",
                 "children": [
                   {
-                    "id": 4628,
+                    "id": 4706,
                     "label": "CHF 1'250'000.00, Donatore/trice: economiesuisse, Attore/trice: Allianz Sicherheit Schweiz, Zürich",
                     "type": "allowance",
                     "children": []
@@ -198,7 +198,7 @@
                     "children": []
                   },
                   {
-                    "id": 4627,
+                    "id": 4705,
                     "label": "CHF 200'000.00, Donatore/trice: Swissmem, Attore/trice: Allianz Sicherheit Schweiz, Zürich",
                     "type": "allowance",
                     "children": []
@@ -216,13 +216,19 @@
                     "children": []
                   },
                   {
+                    "id": 4709,
+                    "label": "CHF 65'000.00, Donatore/trice: Swissmem, Attore/trice: Allianz Sicherheit Schweiz, Zürich",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
                     "id": 4682,
                     "label": "CHF 40'000.00, Donatore/trice: Gruppe für eine Schweiz ohne Armee, Attore/trice: Referendum sul materiale bellico, Zurigo",
                     "type": "allowance",
                     "children": []
                   },
                   {
-                    "id": 4636,
+                    "id": 4707,
                     "label": "CHF 20'000.00, Donatore/trice: Zürcher Handelskammer, Attore/trice: Allianz Sicherheit Schweiz, Zürich",
                     "type": "allowance",
                     "children": []
@@ -13005,6 +13011,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "f11e01e80b18d9bbc4fbf5a353a987468a701973b6a556f99f3bcb445095e76a"
+    "data_checksum_sha256": "604dca1803c5fbc5c08a3727e7d7ba0a29915476e9c6951d6c47b09b36971f32"
   }
 }

@@ -22118,6 +22118,14 @@
                                 "campaign_id": 603,
                                 "download_path": "/api/frontend/latest/it/downloads/campaigns/603/forms/111",
                                 "children": []
+                              },
+                              {
+                                "id": 117,
+                                "label": "Comunicazione del conto finale delle entrate",
+                                "type": "form",
+                                "campaign_id": 603,
+                                "download_path": "/api/frontend/latest/it/downloads/campaigns/603/forms/117",
+                                "children": []
                               }
                             ]
                           }
@@ -25083,6 +25091,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "272e150d2628cbb31fac1333b9d8b1eef9dd5802a5da3ff08de185d0c9ea3b7d"
+    "data_checksum_sha256": "9930ab602b6ec07fc07619ba8f8bd6f33a85cfc3bb444211b43f97d78200bba7"
   }
 }

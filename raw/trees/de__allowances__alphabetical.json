@@ -232,7 +232,7 @@
                         "children": []
                       },
                       {
-                        "id": 4628,
+                        "id": 4706,
                         "label": "Zuwender/in: economiesuisse, Akteur/in: Allianz Sicherheit Schweiz, Zürich",
                         "type": "allowance",
                         "children": []
@@ -262,13 +262,19 @@
                         "children": []
                       },
                       {
-                        "id": 4627,
+                        "id": 4705,
                         "label": "Zuwender/in: Swissmem, Akteur/in: Allianz Sicherheit Schweiz, Zürich",
                         "type": "allowance",
                         "children": []
                       },
                       {
-                        "id": 4636,
+                        "id": 4709,
+                        "label": "Zuwender/in: Swissmem, Akteur/in: Allianz Sicherheit Schweiz, Zürich",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4707,
                         "label": "Zuwender/in: Zürcher Handelskammer, Akteur/in: Allianz Sicherheit Schweiz, Zürich",
                         "type": "allowance",
                         "children": []
@@ -13649,6 +13655,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "b1379b92fa13c7c2e799ced3a3332835ea47e6d019ee31865879dce2a4ae203e"
+    "data_checksum_sha256": "f0b00aa3244477cc9896eaa838f4f59c16598a939f8eb95129725a7dda6e44d7"
   }
 }
