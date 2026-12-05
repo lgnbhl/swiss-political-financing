@@ -207,6 +207,22 @@
                             "campaign_id": 601,
                             "download_path": "/api/frontend/latest/it/downloads/campaigns/601/forms/114",
                             "children": []
+                          },
+                          {
+                            "id": 115,
+                            "label": "Comunicazione del conto finale delle entrate",
+                            "type": "form",
+                            "campaign_id": 601,
+                            "download_path": "/api/frontend/latest/it/downloads/campaigns/601/forms/115",
+                            "children": []
+                          },
+                          {
+                            "id": 116,
+                            "label": "Comunicazione di liberalità superiori a 15 000 franchi (conto finale)",
+                            "type": "form",
+                            "campaign_id": 601,
+                            "download_path": "/api/frontend/latest/it/downloads/campaigns/601/forms/116",
+                            "children": []
                           }
                         ]
                       }
@@ -5611,6 +5627,14 @@
                             "campaign_id": 608,
                             "download_path": "/api/frontend/latest/it/downloads/campaigns/608/forms/111",
                             "children": []
+                          },
+                          {
+                            "id": 117,
+                            "label": "Comunicazione del conto finale delle entrate",
+                            "type": "form",
+                            "campaign_id": 608,
+                            "download_path": "/api/frontend/latest/it/downloads/campaigns/608/forms/117",
+                            "children": []
                           }
                         ]
                       }
@@ -10234,6 +10258,14 @@
                             "type": "form",
                             "campaign_id": 607,
                             "download_path": "/api/frontend/latest/it/downloads/campaigns/607/forms/111",
+                            "children": []
+                          },
+                          {
+                            "id": 117,
+                            "label": "Comunicazione del conto finale delle entrate",
+                            "type": "form",
+                            "campaign_id": 607,
+                            "download_path": "/api/frontend/latest/it/downloads/campaigns/607/forms/117",
                             "children": []
                           }
                         ]
@@ -18654,6 +18686,22 @@
                             "campaign_id": 605,
                             "download_path": "/api/frontend/latest/it/downloads/campaigns/605/forms/112",
                             "children": []
+                          },
+                          {
+                            "id": 117,
+                            "label": "Comunicazione del conto finale delle entrate",
+                            "type": "form",
+                            "campaign_id": 605,
+                            "download_path": "/api/frontend/latest/it/downloads/campaigns/605/forms/117",
+                            "children": []
+                          },
+                          {
+                            "id": 118,
+                            "label": "Comunicazione di liberalità superiori a 15 000 franchi (conto finale)",
+                            "type": "form",
+                            "campaign_id": 605,
+                            "download_path": "/api/frontend/latest/it/downloads/campaigns/605/forms/118",
+                            "children": []
                           }
                         ]
                       }
@@ -24657,6 +24705,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "951a767cb10c54a3fcdd80507fe0a943c3a4804d169f6b72015768ad91d35744"
+    "data_checksum_sha256": "319fb26f41a650cac239dd5cc77f84b3e50020b9c3f2098fe1ec69fc60e925f9"
   }
 }

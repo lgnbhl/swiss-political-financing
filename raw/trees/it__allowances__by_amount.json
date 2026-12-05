@@ -154,19 +154,25 @@
                     "children": []
                   },
                   {
-                    "id": 4631,
+                    "id": 4738,
                     "label": "CHF 50'000.00, Donatore/trice: FDP.Die Liberalen, Attore/trice: JA zur Individualbesteuerung, Bern",
                     "type": "allowance",
                     "children": []
                   },
                   {
-                    "id": 4630,
+                    "id": 4737,
                     "label": "CHF 20'000.00, Donatore/trice: alliance F, Attore/trice: JA zur Individualbesteuerung, Bern",
                     "type": "allowance",
                     "children": []
                   },
                   {
-                    "id": 4629,
+                    "id": 4739,
+                    "label": "CHF 20'000.00, Donatore/trice: FDP.Die Liberalen Frauen, Attore/trice: JA zur Individualbesteuerung, Bern",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4736,
                     "label": "CHF 20'000.00, Donatore/trice: Zürcher Handelskammer, Attore/trice: JA zur Individualbesteuerung, Bern",
                     "type": "allowance",
                     "children": []
@@ -321,6 +327,18 @@
                 "type": "budget",
                 "children": [
                   {
+                    "id": 4740,
+                    "label": "CHF 1'138'742.76, Donatore/trice: economiesuisse Verband der Schweizer Unternehmen, Attore/trice: Überparteiliches Komitee Nein zur Neutralitätsinitiative, Zürich",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4741,
+                    "label": "CHF 48'057.90, Donatore/trice: economiesuisse Verband der Schweizer Unternehmen, Attore/trice: Überparteiliches Komitee Nein zur Neutralitätsinitiative, Zürich",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
                     "id": 4626,
                     "label": "CHF 40'000.00, Donatore/trice: Blocher Christoph, Attore/trice: Bewegung für Neutralität, Solothurn",
                     "type": "allowance",
@@ -440,6 +458,18 @@
                   {
                     "id": 4678,
                     "label": "CHF 205'000.00, Donatore/trice: Visempio Stiftung, Attore/trice: Verein Sauberes Wasser für alle, Wiedlisbach",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4720,
+                    "label": "CHF 50'000.00, Donatore/trice: Prométerre, Attore/trice: Agri Médias Sàrl, Lausanne",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4721,
+                    "label": "CHF 46'500.00, Donatore/trice: AgorA, Attore/trice: Agri Médias Sàrl, Lausanne",
                     "type": "allowance",
                     "children": []
                   }
@@ -13011,6 +13041,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "604dca1803c5fbc5c08a3727e7d7ba0a29915476e9c6951d6c47b09b36971f32"
+    "data_checksum_sha256": "b761de6ab51ce8da28f79280a8ade49014a0a615980522529581c4ce85f8a73d"
   }
 }

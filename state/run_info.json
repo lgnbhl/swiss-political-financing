@@ -1,19 +1,19 @@
 {
-  "finished_at": "2026-11-28T17:58:20+0000",
-  "duration_sec": 91.7,
+  "finished_at": "2026-12-05T18:38:05+0000",
+  "duration_sec": 100.6,
   "languages": ["de", "fr", "it"],
   "counts": {
-    "declarations": 2904,
-    "declaration_candidates": 17019,
-    "contributions": 6177,
+    "declarations": 2916,
+    "declaration_candidates": 17031,
+    "contributions": 6192,
     "mandate_contributions": 3324,
-    "forms": 4320,
-    "form_appearances": 21636,
-    "allowances": 6177,
+    "forms": 4338,
+    "form_appearances": 21690,
+    "allowances": 6192,
     "events": 108,
     "actors": 1200,
     "candidates": 1026,
     "people": 0,
-    "manifest": 4503
+    "manifest": 4521
   }
 }

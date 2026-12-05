@@ -577,6 +577,14 @@
                         "campaign_id": 608,
                         "download_path": "/api/frontend/latest/fr/downloads/campaigns/608/forms/111",
                         "children": []
+                      },
+                      {
+                        "id": 117,
+                        "label": "Déclaration du décompte final des recettes",
+                        "type": "form",
+                        "campaign_id": 608,
+                        "download_path": "/api/frontend/latest/fr/downloads/campaigns/608/forms/117",
+                        "children": []
                       }
                     ]
                   }
@@ -598,6 +606,14 @@
                         "type": "form",
                         "campaign_id": 607,
                         "download_path": "/api/frontend/latest/fr/downloads/campaigns/607/forms/111",
+                        "children": []
+                      },
+                      {
+                        "id": 117,
+                        "label": "Déclaration du décompte final des recettes",
+                        "type": "form",
+                        "campaign_id": 607,
+                        "download_path": "/api/frontend/latest/fr/downloads/campaigns/607/forms/117",
                         "children": []
                       }
                     ]
@@ -719,6 +735,22 @@
                         "campaign_id": 605,
                         "download_path": "/api/frontend/latest/fr/downloads/campaigns/605/forms/112",
                         "children": []
+                      },
+                      {
+                        "id": 117,
+                        "label": "Déclaration du décompte final des recettes",
+                        "type": "form",
+                        "campaign_id": 605,
+                        "download_path": "/api/frontend/latest/fr/downloads/campaigns/605/forms/117",
+                        "children": []
+                      },
+                      {
+                        "id": 118,
+                        "label": "Déclaration de libéralités supérieures à 15 000 francs (décompte final)",
+                        "type": "form",
+                        "campaign_id": 605,
+                        "download_path": "/api/frontend/latest/fr/downloads/campaigns/605/forms/118",
+                        "children": []
                       }
                     ]
                   }
@@ -762,6 +794,22 @@
                         "type": "form",
                         "campaign_id": 601,
                         "download_path": "/api/frontend/latest/fr/downloads/campaigns/601/forms/114",
+                        "children": []
+                      },
+                      {
+                        "id": 115,
+                        "label": "Déclaration du décompte final des recettes",
+                        "type": "form",
+                        "campaign_id": 601,
+                        "download_path": "/api/frontend/latest/fr/downloads/campaigns/601/forms/115",
+                        "children": []
+                      },
+                      {
+                        "id": 116,
+                        "label": "Déclaration de libéralités supérieures à 15 000 francs (décompte final)",
+                        "type": "form",
+                        "campaign_id": 601,
+                        "download_path": "/api/frontend/latest/fr/downloads/campaigns/601/forms/116",
                         "children": []
                       }
                     ]
@@ -18812,6 +18860,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "8018d101dbec306a7c106550f47c7e099d4e37ed74e4125244f51691bc772956"
+    "data_checksum_sha256": "c3f555efe2398db2278d3589c6a290d45f6dd75bd22d9fb0b6816cf8ac62749c"
   }
 }

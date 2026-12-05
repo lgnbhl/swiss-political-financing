@@ -154,19 +154,25 @@
                     "children": []
                   },
                   {
-                    "id": 4631,
+                    "id": 4738,
                     "label": "CHF 50'000.00, Zuwender/in: FDP.Die Liberalen, Akteur/in: JA zur Individualbesteuerung, Bern",
                     "type": "allowance",
                     "children": []
                   },
                   {
-                    "id": 4630,
+                    "id": 4737,
                     "label": "CHF 20'000.00, Zuwender/in: alliance F, Akteur/in: JA zur Individualbesteuerung, Bern",
                     "type": "allowance",
                     "children": []
                   },
                   {
-                    "id": 4629,
+                    "id": 4739,
+                    "label": "CHF 20'000.00, Zuwender/in: FDP.Die Liberalen Frauen, Akteur/in: JA zur Individualbesteuerung, Bern",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4736,
                     "label": "CHF 20'000.00, Zuwender/in: Zürcher Handelskammer, Akteur/in: JA zur Individualbesteuerung, Bern",
                     "type": "allowance",
                     "children": []
@@ -321,6 +327,18 @@
                 "type": "budget",
                 "children": [
                   {
+                    "id": 4740,
+                    "label": "CHF 1'138'742.76, Zuwender/in: economiesuisse Verband der Schweizer Unternehmen, Akteur/in: Überparteiliches Komitee Nein zur Neutralitätsinitiative, Zürich",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4741,
+                    "label": "CHF 48'057.90, Zuwender/in: economiesuisse Verband der Schweizer Unternehmen, Akteur/in: Überparteiliches Komitee Nein zur Neutralitätsinitiative, Zürich",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
                     "id": 4626,
                     "label": "CHF 40'000.00, Zuwender/in: Blocher Christoph, Akteur/in: Bewegung für Neutralität, Solothurn",
                     "type": "allowance",
@@ -440,6 +458,18 @@
                   {
                     "id": 4678,
                     "label": "CHF 205'000.00, Zuwender/in: Visempio Stiftung, Akteur/in: Verein Sauberes Wasser für alle, Wiedlisbach",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4720,
+                    "label": "CHF 50'000.00, Zuwender/in: Prométerre, Akteur/in: Agri Médias Sàrl, Lausanne",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4721,
+                    "label": "CHF 46'500.00, Zuwender/in: AgorA, Akteur/in: Agri Médias Sàrl, Lausanne",
                     "type": "allowance",
                     "children": []
                   }
@@ -13011,6 +13041,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "b788cf0ce376f0813838c48ad6179e093d47503bfb18e985f74b6a3a6da72741"
+    "data_checksum_sha256": "69e10addea1de8e66051ca0a147a81d3aa43050f47655ebab62ea51b5f263328"
   }
 }

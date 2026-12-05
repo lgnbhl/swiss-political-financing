@@ -187,19 +187,25 @@
                     "type": "donor",
                     "children": [
                       {
-                        "id": 4630,
+                        "id": 4737,
                         "label": "Donatore/trice: alliance F, Attore/trice: JA zur Individualbesteuerung, Bern",
                         "type": "allowance",
                         "children": []
                       },
                       {
-                        "id": 4631,
+                        "id": 4738,
                         "label": "Donatore/trice: FDP.Die Liberalen, Attore/trice: JA zur Individualbesteuerung, Bern",
                         "type": "allowance",
                         "children": []
                       },
                       {
-                        "id": 4629,
+                        "id": 4739,
+                        "label": "Donatore/trice: FDP.Die Liberalen Frauen, Attore/trice: JA zur Individualbesteuerung, Bern",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4736,
                         "label": "Donatore/trice: Zürcher Handelskammer, Attore/trice: JA zur Individualbesteuerung, Bern",
                         "type": "allowance",
                         "children": []
@@ -388,6 +394,25 @@
                         "children": []
                       }
                     ]
+                  },
+                  {
+                    "id": 1,
+                    "label": "persona giuridica o società di persone",
+                    "type": "donor",
+                    "children": [
+                      {
+                        "id": 4740,
+                        "label": "Donatore/trice: economiesuisse Verband der Schweizer Unternehmen, Attore/trice: Überparteiliches Komitee Nein zur Neutralitätsinitiative, Zürich",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4741,
+                        "label": "Donatore/trice: economiesuisse Verband der Schweizer Unternehmen, Attore/trice: Überparteiliches Komitee Nein zur Neutralitätsinitiative, Zürich",
+                        "type": "allowance",
+                        "children": []
+                      }
+                    ]
                   }
                 ]
               }
@@ -526,6 +551,18 @@
                     "label": "persona giuridica o società di persone",
                     "type": "donor",
                     "children": [
+                      {
+                        "id": 4721,
+                        "label": "Donatore/trice: AgorA, Attore/trice: Agri Médias Sàrl, Lausanne",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4720,
+                        "label": "Donatore/trice: Prométerre, Attore/trice: Agri Médias Sàrl, Lausanne",
+                        "type": "allowance",
+                        "children": []
+                      },
                       {
                         "id": 4678,
                         "label": "Donatore/trice: Visempio Stiftung, Attore/trice: Verein Sauberes Wasser für alle, Wiedlisbach",
@@ -13655,6 +13692,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "f5853689daa12040c9217894467f9ce59b928411265447e4c421c76980a2d7e2"
+    "data_checksum_sha256": "8af67dc15528815a4319ae273530b6bda388f335f09795d9118fbfb953f5ccd4"
   }
 }

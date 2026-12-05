@@ -207,6 +207,22 @@
                             "campaign_id": 601,
                             "download_path": "/api/frontend/latest/de/downloads/campaigns/601/forms/114",
                             "children": []
+                          },
+                          {
+                            "id": 115,
+                            "label": "Offenlegung der Schlussrechnung über die Einnahmen",
+                            "type": "form",
+                            "campaign_id": 601,
+                            "download_path": "/api/frontend/latest/de/downloads/campaigns/601/forms/115",
+                            "children": []
+                          },
+                          {
+                            "id": 116,
+                            "label": "Offenlegung von Zuwendungen über 15 000 Franken (Schlussrechnung)",
+                            "type": "form",
+                            "campaign_id": 601,
+                            "download_path": "/api/frontend/latest/de/downloads/campaigns/601/forms/116",
+                            "children": []
                           }
                         ]
                       }
@@ -9186,6 +9202,14 @@
                             "campaign_id": 608,
                             "download_path": "/api/frontend/latest/de/downloads/campaigns/608/forms/111",
                             "children": []
+                          },
+                          {
+                            "id": 117,
+                            "label": "Offenlegung der Schlussrechnung über die Einnahmen",
+                            "type": "form",
+                            "campaign_id": 608,
+                            "download_path": "/api/frontend/latest/de/downloads/campaigns/608/forms/117",
+                            "children": []
                           }
                         ]
                       }
@@ -10778,6 +10802,14 @@
                             "type": "form",
                             "campaign_id": 607,
                             "download_path": "/api/frontend/latest/de/downloads/campaigns/607/forms/111",
+                            "children": []
+                          },
+                          {
+                            "id": 117,
+                            "label": "Offenlegung der Schlussrechnung über die Einnahmen",
+                            "type": "form",
+                            "campaign_id": 607,
+                            "download_path": "/api/frontend/latest/de/downloads/campaigns/607/forms/117",
                             "children": []
                           }
                         ]
@@ -18654,6 +18686,22 @@
                             "campaign_id": 605,
                             "download_path": "/api/frontend/latest/de/downloads/campaigns/605/forms/112",
                             "children": []
+                          },
+                          {
+                            "id": 117,
+                            "label": "Offenlegung der Schlussrechnung über die Einnahmen",
+                            "type": "form",
+                            "campaign_id": 605,
+                            "download_path": "/api/frontend/latest/de/downloads/campaigns/605/forms/117",
+                            "children": []
+                          },
+                          {
+                            "id": 118,
+                            "label": "Offenlegung von Zuwendungen über 15 000 Franken (Schlussrechnung)",
+                            "type": "form",
+                            "campaign_id": 605,
+                            "download_path": "/api/frontend/latest/de/downloads/campaigns/605/forms/118",
+                            "children": []
                           }
                         ]
                       }
@@ -24657,6 +24705,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "9458d0972ef475ac6b1f9b2b0121435ed727a19a619e407d40f50e096998c7c7"
+    "data_checksum_sha256": "48fa482f01338bf11b34d4da43a770f203b97e890d32e10ecb0efc7dc78a01fc"
   }
 }

@@ -16722,6 +16722,22 @@
                                 "campaign_id": 601,
                                 "download_path": "/api/frontend/latest/de/downloads/campaigns/601/forms/114",
                                 "children": []
+                              },
+                              {
+                                "id": 115,
+                                "label": "Offenlegung der Schlussrechnung über die Einnahmen",
+                                "type": "form",
+                                "campaign_id": 601,
+                                "download_path": "/api/frontend/latest/de/downloads/campaigns/601/forms/115",
+                                "children": []
+                              },
+                              {
+                                "id": 116,
+                                "label": "Offenlegung von Zuwendungen über 15 000 Franken (Schlussrechnung)",
+                                "type": "form",
+                                "campaign_id": 601,
+                                "download_path": "/api/frontend/latest/de/downloads/campaigns/601/forms/116",
+                                "children": []
                               }
                             ]
                           }
@@ -20710,6 +20726,14 @@
                                 "campaign_id": 608,
                                 "download_path": "/api/frontend/latest/de/downloads/campaigns/608/forms/111",
                                 "children": []
+                              },
+                              {
+                                "id": 117,
+                                "label": "Offenlegung der Schlussrechnung über die Einnahmen",
+                                "type": "form",
+                                "campaign_id": 608,
+                                "download_path": "/api/frontend/latest/de/downloads/campaigns/608/forms/117",
+                                "children": []
                               }
                             ]
                           }
@@ -21133,6 +21157,14 @@
                                 "type": "form",
                                 "campaign_id": 607,
                                 "download_path": "/api/frontend/latest/de/downloads/campaigns/607/forms/111",
+                                "children": []
+                              },
+                              {
+                                "id": 117,
+                                "label": "Offenlegung der Schlussrechnung über die Einnahmen",
+                                "type": "form",
+                                "campaign_id": 607,
+                                "download_path": "/api/frontend/latest/de/downloads/campaigns/607/forms/117",
                                 "children": []
                               }
                             ]
@@ -25074,6 +25106,22 @@
                                 "campaign_id": 605,
                                 "download_path": "/api/frontend/latest/de/downloads/campaigns/605/forms/112",
                                 "children": []
+                              },
+                              {
+                                "id": 117,
+                                "label": "Offenlegung der Schlussrechnung über die Einnahmen",
+                                "type": "form",
+                                "campaign_id": 605,
+                                "download_path": "/api/frontend/latest/de/downloads/campaigns/605/forms/117",
+                                "children": []
+                              },
+                              {
+                                "id": 118,
+                                "label": "Offenlegung von Zuwendungen über 15 000 Franken (Schlussrechnung)",
+                                "type": "form",
+                                "campaign_id": 605,
+                                "download_path": "/api/frontend/latest/de/downloads/campaigns/605/forms/118",
+                                "children": []
                               }
                             ]
                           }
@@ -25091,6 +25139,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "0557ac9a20c5b02b9a36b174811937d8413f40103979d307f7b223ee0b5bbd41"
+    "data_checksum_sha256": "f19b90872c4a0e60b4930ad26cde5c9f84dbb75b88437f9f7c3dc43182aadee4"
   }
 }
