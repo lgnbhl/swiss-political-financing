@@ -327,8 +327,56 @@
                 "type": "budget",
                 "children": [
                   {
+                    "id": 4742,
+                    "label": "CHF 4'378'865.45, Donatore/trice: Blocher Christoph, Attore/trice: Wahrung der Schweizer Neutralität, Herrliberg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4744,
+                    "label": "CHF 1'375'178.44, Donatore/trice: Pro Schweiz, Attore/trice: Wahrung der Schweizer Neutralität, Herrliberg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
                     "id": 4740,
                     "label": "CHF 1'138'742.76, Donatore/trice: economiesuisse Verband der Schweizer Unternehmen, Attore/trice: Überparteiliches Komitee Nein zur Neutralitätsinitiative, Zürich",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4748,
+                    "label": "CHF 167'473.50, Donatore/trice: Stähli Albert, Attore/trice: Wahrung der Schweizer Neutralität, Herrliberg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4747,
+                    "label": "CHF 133'316.58, Donatore/trice: Verein zur Wahrung der Schweizer Neutralität, Attore/trice: Wahrung der Schweizer Neutralität, Herrliberg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4749,
+                    "label": "CHF 130'821.98, Donatore/trice: Pro Schweiz, Attore/trice: Wahrung der Schweizer Neutralität, Herrliberg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4745,
+                    "label": "CHF 100'000.00, Donatore/trice: Emil Frey AG, Attore/trice: Wahrung der Schweizer Neutralität, Herrliberg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4743,
+                    "label": "CHF 100'000.00, Donatore/trice: Stiftung für bürgerliche Politik, Attore/trice: Wahrung der Schweizer Neutralität, Herrliberg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4746,
+                    "label": "CHF 50'000.00, Donatore/trice: Schweizerische Volkspartei (SVP), Attore/trice: Wahrung der Schweizer Neutralität, Herrliberg",
                     "type": "allowance",
                     "children": []
                   },
@@ -450,14 +498,56 @@
                 "type": "budget",
                 "children": [
                   {
+                    "id": 4724,
+                    "label": "CHF 550'000.00, Donatore/trice: Proviande, Attore/trice: Unione Svizzera dei Contadini (USC), Brugg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
                     "id": 4675,
                     "label": "CHF 415'000.00, Donatore/trice: Kummer Walter, Attore/trice: Verein Sauberes Wasser für alle, Wiedlisbach",
                     "type": "allowance",
                     "children": []
                   },
                   {
+                    "id": 4725,
+                    "label": "CHF 350'000.00, Donatore/trice: Schweizer Milchproduzenten, Attore/trice: Unione Svizzera dei Contadini (USC), Brugg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
                     "id": 4678,
                     "label": "CHF 205'000.00, Donatore/trice: Visempio Stiftung, Attore/trice: Verein Sauberes Wasser für alle, Wiedlisbach",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4733,
+                    "label": "CHF 157'248.00, Donatore/trice: Schweizer Bauernverband, Attore/trice: Unione Svizzera dei Contadini (USC), Brugg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4726,
+                    "label": "CHF 120'000.00, Donatore/trice: Gastrosuisse, Attore/trice: Unione Svizzera dei Contadini (USC), Brugg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4727,
+                    "label": "CHF 100'000.00, Donatore/trice: BO Milch, Attore/trice: Unione Svizzera dei Contadini (USC), Brugg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4729,
+                    "label": "CHF 61'000.00, Donatore/trice: Gallosuisse, Attore/trice: Unione Svizzera dei Contadini (USC), Brugg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4728,
+                    "label": "CHF 60'000.00, Donatore/trice: Vereinigung der Schweizerischen Milchindustrie, Attore/trice: Unione Svizzera dei Contadini (USC), Brugg",
                     "type": "allowance",
                     "children": []
                   },
@@ -470,6 +560,18 @@
                   {
                     "id": 4721,
                     "label": "CHF 46'500.00, Donatore/trice: AgorA, Attore/trice: Agri Médias Sàrl, Lausanne",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4730,
+                    "label": "CHF 40'000.00, Donatore/trice: Fromarte, Attore/trice: Unione Svizzera dei Contadini (USC), Brugg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4731,
+                    "label": "CHF 15'000.00, Donatore/trice: Arbeitsgemeinschaft Schweizerischer Rinderzüchter, Attore/trice: Unione Svizzera dei Contadini (USC), Brugg",
                     "type": "allowance",
                     "children": []
                   }
@@ -13041,6 +13143,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "b761de6ab51ce8da28f79280a8ade49014a0a615980522529581c4ce85f8a73d"
+    "data_checksum_sha256": "940644f700db9d1c2d8b4c0c5127094dafa0dbbb1e5571c16f34d3577139801e"
   }
 }

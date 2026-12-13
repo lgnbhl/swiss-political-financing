@@ -392,6 +392,18 @@
                         "label": "Donatore/trice: Blocher Christoph, Attore/trice: Bewegung für Neutralität, Solothurn",
                         "type": "allowance",
                         "children": []
+                      },
+                      {
+                        "id": 4742,
+                        "label": "Donatore/trice: Blocher Christoph, Attore/trice: Wahrung der Schweizer Neutralität, Herrliberg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4748,
+                        "label": "Donatore/trice: Stähli Albert, Attore/trice: Wahrung der Schweizer Neutralität, Herrliberg",
+                        "type": "allowance",
+                        "children": []
                       }
                     ]
                   },
@@ -409,6 +421,42 @@
                       {
                         "id": 4741,
                         "label": "Donatore/trice: economiesuisse Verband der Schweizer Unternehmen, Attore/trice: Überparteiliches Komitee Nein zur Neutralitätsinitiative, Zürich",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4745,
+                        "label": "Donatore/trice: Emil Frey AG, Attore/trice: Wahrung der Schweizer Neutralität, Herrliberg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4744,
+                        "label": "Donatore/trice: Pro Schweiz, Attore/trice: Wahrung der Schweizer Neutralität, Herrliberg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4749,
+                        "label": "Donatore/trice: Pro Schweiz, Attore/trice: Wahrung der Schweizer Neutralität, Herrliberg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4746,
+                        "label": "Donatore/trice: Schweizerische Volkspartei (SVP), Attore/trice: Wahrung der Schweizer Neutralität, Herrliberg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4743,
+                        "label": "Donatore/trice: Stiftung für bürgerliche Politik, Attore/trice: Wahrung der Schweizer Neutralität, Herrliberg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4747,
+                        "label": "Donatore/trice: Verein zur Wahrung der Schweizer Neutralität, Attore/trice: Wahrung der Schweizer Neutralität, Herrliberg",
                         "type": "allowance",
                         "children": []
                       }
@@ -558,8 +606,62 @@
                         "children": []
                       },
                       {
+                        "id": 4731,
+                        "label": "Donatore/trice: Arbeitsgemeinschaft Schweizerischer Rinderzüchter, Attore/trice: Unione Svizzera dei Contadini (USC), Brugg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4727,
+                        "label": "Donatore/trice: BO Milch, Attore/trice: Unione Svizzera dei Contadini (USC), Brugg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4730,
+                        "label": "Donatore/trice: Fromarte, Attore/trice: Unione Svizzera dei Contadini (USC), Brugg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4729,
+                        "label": "Donatore/trice: Gallosuisse, Attore/trice: Unione Svizzera dei Contadini (USC), Brugg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4726,
+                        "label": "Donatore/trice: Gastrosuisse, Attore/trice: Unione Svizzera dei Contadini (USC), Brugg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
                         "id": 4720,
                         "label": "Donatore/trice: Prométerre, Attore/trice: Agri Médias Sàrl, Lausanne",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4724,
+                        "label": "Donatore/trice: Proviande, Attore/trice: Unione Svizzera dei Contadini (USC), Brugg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4733,
+                        "label": "Donatore/trice: Schweizer Bauernverband, Attore/trice: Unione Svizzera dei Contadini (USC), Brugg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4725,
+                        "label": "Donatore/trice: Schweizer Milchproduzenten, Attore/trice: Unione Svizzera dei Contadini (USC), Brugg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4728,
+                        "label": "Donatore/trice: Vereinigung der Schweizerischen Milchindustrie, Attore/trice: Unione Svizzera dei Contadini (USC), Brugg",
                         "type": "allowance",
                         "children": []
                       },
@@ -13692,6 +13794,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "8af67dc15528815a4319ae273530b6bda388f335f09795d9118fbfb953f5ccd4"
+    "data_checksum_sha256": "27db47a7c2b33bb1a838fddcc438482c03ede7e148fead890feeffb85abf1054"
   }
 }

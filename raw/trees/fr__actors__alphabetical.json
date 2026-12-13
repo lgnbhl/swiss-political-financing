@@ -17340,6 +17340,22 @@
                             "campaign_id": 597,
                             "download_path": "/api/frontend/latest/fr/downloads/campaigns/597/forms/114",
                             "children": []
+                          },
+                          {
+                            "id": 115,
+                            "label": "Déclaration du décompte final des recettes",
+                            "type": "form",
+                            "campaign_id": 597,
+                            "download_path": "/api/frontend/latest/fr/downloads/campaigns/597/forms/115",
+                            "children": []
+                          },
+                          {
+                            "id": 116,
+                            "label": "Déclaration de libéralités supérieures à 15 000 francs (décompte final)",
+                            "type": "form",
+                            "campaign_id": 597,
+                            "download_path": "/api/frontend/latest/fr/downloads/campaigns/597/forms/116",
+                            "children": []
                           }
                         ]
                       }
@@ -18171,6 +18187,22 @@
                             "type": "form",
                             "campaign_id": 602,
                             "download_path": "/api/frontend/latest/fr/downloads/campaigns/602/forms/112",
+                            "children": []
+                          },
+                          {
+                            "id": 117,
+                            "label": "Déclaration du décompte final des recettes",
+                            "type": "form",
+                            "campaign_id": 602,
+                            "download_path": "/api/frontend/latest/fr/downloads/campaigns/602/forms/117",
+                            "children": []
+                          },
+                          {
+                            "id": 118,
+                            "label": "Déclaration de libéralités supérieures à 15 000 francs (décompte final)",
+                            "type": "form",
+                            "campaign_id": 602,
+                            "download_path": "/api/frontend/latest/fr/downloads/campaigns/602/forms/118",
                             "children": []
                           }
                         ]
@@ -24705,6 +24737,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "015daf31dcc04c4643bcbebf62836565d8c51a497fb66cc83870bab5f8d70684"
+    "data_checksum_sha256": "7caa943a915c60ae14fb241bbdeff2d5a36868ff66a521e364590bd666747595"
   }
 }

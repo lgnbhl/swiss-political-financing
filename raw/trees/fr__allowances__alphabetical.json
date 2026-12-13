@@ -392,6 +392,18 @@
                         "label": "Donateur/trice: Blocher Christoph, Acteur/trice: Bewegung für Neutralität, Solothurn",
                         "type": "allowance",
                         "children": []
+                      },
+                      {
+                        "id": 4742,
+                        "label": "Donateur/trice: Blocher Christoph, Acteur/trice: Wahrung der Schweizer Neutralität, Herrliberg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4748,
+                        "label": "Donateur/trice: Stähli Albert, Acteur/trice: Wahrung der Schweizer Neutralität, Herrliberg",
+                        "type": "allowance",
+                        "children": []
                       }
                     ]
                   },
@@ -409,6 +421,42 @@
                       {
                         "id": 4741,
                         "label": "Donateur/trice: economiesuisse Verband der Schweizer Unternehmen, Acteur/trice: Überparteiliches Komitee Nein zur Neutralitätsinitiative, Zürich",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4745,
+                        "label": "Donateur/trice: Emil Frey AG, Acteur/trice: Wahrung der Schweizer Neutralität, Herrliberg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4744,
+                        "label": "Donateur/trice: Pro Schweiz, Acteur/trice: Wahrung der Schweizer Neutralität, Herrliberg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4749,
+                        "label": "Donateur/trice: Pro Schweiz, Acteur/trice: Wahrung der Schweizer Neutralität, Herrliberg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4746,
+                        "label": "Donateur/trice: Schweizerische Volkspartei (SVP), Acteur/trice: Wahrung der Schweizer Neutralität, Herrliberg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4743,
+                        "label": "Donateur/trice: Stiftung für bürgerliche Politik, Acteur/trice: Wahrung der Schweizer Neutralität, Herrliberg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4747,
+                        "label": "Donateur/trice: Verein zur Wahrung der Schweizer Neutralität, Acteur/trice: Wahrung der Schweizer Neutralität, Herrliberg",
                         "type": "allowance",
                         "children": []
                       }
@@ -558,8 +606,62 @@
                         "children": []
                       },
                       {
+                        "id": 4731,
+                        "label": "Donateur/trice: Arbeitsgemeinschaft Schweizerischer Rinderzüchter, Acteur/trice: Union Suisse des Paysans (USP), Brugg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4727,
+                        "label": "Donateur/trice: BO Milch, Acteur/trice: Union Suisse des Paysans (USP), Brugg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4730,
+                        "label": "Donateur/trice: Fromarte, Acteur/trice: Union Suisse des Paysans (USP), Brugg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4729,
+                        "label": "Donateur/trice: Gallosuisse, Acteur/trice: Union Suisse des Paysans (USP), Brugg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4726,
+                        "label": "Donateur/trice: Gastrosuisse, Acteur/trice: Union Suisse des Paysans (USP), Brugg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
                         "id": 4720,
                         "label": "Donateur/trice: Prométerre, Acteur/trice: Agri Médias Sàrl, Lausanne",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4724,
+                        "label": "Donateur/trice: Proviande, Acteur/trice: Union Suisse des Paysans (USP), Brugg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4733,
+                        "label": "Donateur/trice: Schweizer Bauernverband, Acteur/trice: Union Suisse des Paysans (USP), Brugg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4725,
+                        "label": "Donateur/trice: Schweizer Milchproduzenten, Acteur/trice: Union Suisse des Paysans (USP), Brugg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4728,
+                        "label": "Donateur/trice: Vereinigung der Schweizerischen Milchindustrie, Acteur/trice: Union Suisse des Paysans (USP), Brugg",
                         "type": "allowance",
                         "children": []
                       },
@@ -13692,6 +13794,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "70abb85a098ce471d0f9f67f51a2fd6fbb4539ec05fa4462e9715129327a78b8"
+    "data_checksum_sha256": "9c8e3b7d670ae5edd583ea8ecac2e3b8441427db2f9564c2e527650204eaed1a"
   }
 }

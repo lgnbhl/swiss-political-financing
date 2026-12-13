@@ -21701,6 +21701,22 @@
                                 "campaign_id": 597,
                                 "download_path": "/api/frontend/latest/de/downloads/campaigns/597/forms/114",
                                 "children": []
+                              },
+                              {
+                                "id": 115,
+                                "label": "Offenlegung der Schlussrechnung über die Einnahmen",
+                                "type": "form",
+                                "campaign_id": 597,
+                                "download_path": "/api/frontend/latest/de/downloads/campaigns/597/forms/115",
+                                "children": []
+                              },
+                              {
+                                "id": 116,
+                                "label": "Offenlegung von Zuwendungen über 15 000 Franken (Schlussrechnung)",
+                                "type": "form",
+                                "campaign_id": 597,
+                                "download_path": "/api/frontend/latest/de/downloads/campaigns/597/forms/116",
+                                "children": []
                               }
                             ]
                           }
@@ -24822,6 +24838,22 @@
                                 "campaign_id": 602,
                                 "download_path": "/api/frontend/latest/de/downloads/campaigns/602/forms/112",
                                 "children": []
+                              },
+                              {
+                                "id": 117,
+                                "label": "Offenlegung der Schlussrechnung über die Einnahmen",
+                                "type": "form",
+                                "campaign_id": 602,
+                                "download_path": "/api/frontend/latest/de/downloads/campaigns/602/forms/117",
+                                "children": []
+                              },
+                              {
+                                "id": 118,
+                                "label": "Offenlegung von Zuwendungen über 15 000 Franken (Schlussrechnung)",
+                                "type": "form",
+                                "campaign_id": 602,
+                                "download_path": "/api/frontend/latest/de/downloads/campaigns/602/forms/118",
+                                "children": []
                               }
                             ]
                           }
@@ -25139,6 +25171,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "f19b90872c4a0e60b4930ad26cde5c9f84dbb75b88437f9f7c3dc43182aadee4"
+    "data_checksum_sha256": "6edd982b30a2c1876edd502c46435849233710b0719d73d2e3b05f0dad62d5e5"
   }
 }

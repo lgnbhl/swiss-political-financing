@@ -392,6 +392,18 @@
                         "label": "Zuwender/in: Blocher Christoph, Akteur/in: Bewegung für Neutralität, Solothurn",
                         "type": "allowance",
                         "children": []
+                      },
+                      {
+                        "id": 4742,
+                        "label": "Zuwender/in: Blocher Christoph, Akteur/in: Wahrung der Schweizer Neutralität, Herrliberg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4748,
+                        "label": "Zuwender/in: Stähli Albert, Akteur/in: Wahrung der Schweizer Neutralität, Herrliberg",
+                        "type": "allowance",
+                        "children": []
                       }
                     ]
                   },
@@ -409,6 +421,42 @@
                       {
                         "id": 4741,
                         "label": "Zuwender/in: economiesuisse Verband der Schweizer Unternehmen, Akteur/in: Überparteiliches Komitee Nein zur Neutralitätsinitiative, Zürich",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4745,
+                        "label": "Zuwender/in: Emil Frey AG, Akteur/in: Wahrung der Schweizer Neutralität, Herrliberg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4744,
+                        "label": "Zuwender/in: Pro Schweiz, Akteur/in: Wahrung der Schweizer Neutralität, Herrliberg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4749,
+                        "label": "Zuwender/in: Pro Schweiz, Akteur/in: Wahrung der Schweizer Neutralität, Herrliberg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4746,
+                        "label": "Zuwender/in: Schweizerische Volkspartei (SVP), Akteur/in: Wahrung der Schweizer Neutralität, Herrliberg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4743,
+                        "label": "Zuwender/in: Stiftung für bürgerliche Politik, Akteur/in: Wahrung der Schweizer Neutralität, Herrliberg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4747,
+                        "label": "Zuwender/in: Verein zur Wahrung der Schweizer Neutralität, Akteur/in: Wahrung der Schweizer Neutralität, Herrliberg",
                         "type": "allowance",
                         "children": []
                       }
@@ -558,8 +606,62 @@
                         "children": []
                       },
                       {
+                        "id": 4731,
+                        "label": "Zuwender/in: Arbeitsgemeinschaft Schweizerischer Rinderzüchter, Akteur/in: Schweizer Bauernverband (SBV), Brugg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4727,
+                        "label": "Zuwender/in: BO Milch, Akteur/in: Schweizer Bauernverband (SBV), Brugg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4730,
+                        "label": "Zuwender/in: Fromarte, Akteur/in: Schweizer Bauernverband (SBV), Brugg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4729,
+                        "label": "Zuwender/in: Gallosuisse, Akteur/in: Schweizer Bauernverband (SBV), Brugg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4726,
+                        "label": "Zuwender/in: Gastrosuisse, Akteur/in: Schweizer Bauernverband (SBV), Brugg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
                         "id": 4720,
                         "label": "Zuwender/in: Prométerre, Akteur/in: Agri Médias Sàrl, Lausanne",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4724,
+                        "label": "Zuwender/in: Proviande, Akteur/in: Schweizer Bauernverband (SBV), Brugg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4733,
+                        "label": "Zuwender/in: Schweizer Bauernverband, Akteur/in: Schweizer Bauernverband (SBV), Brugg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4725,
+                        "label": "Zuwender/in: Schweizer Milchproduzenten, Akteur/in: Schweizer Bauernverband (SBV), Brugg",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4728,
+                        "label": "Zuwender/in: Vereinigung der Schweizerischen Milchindustrie, Akteur/in: Schweizer Bauernverband (SBV), Brugg",
                         "type": "allowance",
                         "children": []
                       },
@@ -13692,6 +13794,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "3a3c670ac93179cd83072146ead96afcc1e4c4f780ca74df37293fb29fafb19b"
+    "data_checksum_sha256": "9a70f708f7d1c0c91c43505a747bd35aba45d56ac8a4410d2216f1df0300d8a5"
   }
 }

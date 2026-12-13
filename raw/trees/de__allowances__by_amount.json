@@ -327,8 +327,56 @@
                 "type": "budget",
                 "children": [
                   {
+                    "id": 4742,
+                    "label": "CHF 4'378'865.45, Zuwender/in: Blocher Christoph, Akteur/in: Wahrung der Schweizer Neutralität, Herrliberg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4744,
+                    "label": "CHF 1'375'178.44, Zuwender/in: Pro Schweiz, Akteur/in: Wahrung der Schweizer Neutralität, Herrliberg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
                     "id": 4740,
                     "label": "CHF 1'138'742.76, Zuwender/in: economiesuisse Verband der Schweizer Unternehmen, Akteur/in: Überparteiliches Komitee Nein zur Neutralitätsinitiative, Zürich",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4748,
+                    "label": "CHF 167'473.50, Zuwender/in: Stähli Albert, Akteur/in: Wahrung der Schweizer Neutralität, Herrliberg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4747,
+                    "label": "CHF 133'316.58, Zuwender/in: Verein zur Wahrung der Schweizer Neutralität, Akteur/in: Wahrung der Schweizer Neutralität, Herrliberg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4749,
+                    "label": "CHF 130'821.98, Zuwender/in: Pro Schweiz, Akteur/in: Wahrung der Schweizer Neutralität, Herrliberg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4745,
+                    "label": "CHF 100'000.00, Zuwender/in: Emil Frey AG, Akteur/in: Wahrung der Schweizer Neutralität, Herrliberg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4743,
+                    "label": "CHF 100'000.00, Zuwender/in: Stiftung für bürgerliche Politik, Akteur/in: Wahrung der Schweizer Neutralität, Herrliberg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4746,
+                    "label": "CHF 50'000.00, Zuwender/in: Schweizerische Volkspartei (SVP), Akteur/in: Wahrung der Schweizer Neutralität, Herrliberg",
                     "type": "allowance",
                     "children": []
                   },
@@ -450,14 +498,56 @@
                 "type": "budget",
                 "children": [
                   {
+                    "id": 4724,
+                    "label": "CHF 550'000.00, Zuwender/in: Proviande, Akteur/in: Schweizer Bauernverband (SBV), Brugg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
                     "id": 4675,
                     "label": "CHF 415'000.00, Zuwender/in: Kummer Walter, Akteur/in: Verein Sauberes Wasser für alle, Wiedlisbach",
                     "type": "allowance",
                     "children": []
                   },
                   {
+                    "id": 4725,
+                    "label": "CHF 350'000.00, Zuwender/in: Schweizer Milchproduzenten, Akteur/in: Schweizer Bauernverband (SBV), Brugg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
                     "id": 4678,
                     "label": "CHF 205'000.00, Zuwender/in: Visempio Stiftung, Akteur/in: Verein Sauberes Wasser für alle, Wiedlisbach",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4733,
+                    "label": "CHF 157'248.00, Zuwender/in: Schweizer Bauernverband, Akteur/in: Schweizer Bauernverband (SBV), Brugg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4726,
+                    "label": "CHF 120'000.00, Zuwender/in: Gastrosuisse, Akteur/in: Schweizer Bauernverband (SBV), Brugg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4727,
+                    "label": "CHF 100'000.00, Zuwender/in: BO Milch, Akteur/in: Schweizer Bauernverband (SBV), Brugg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4729,
+                    "label": "CHF 61'000.00, Zuwender/in: Gallosuisse, Akteur/in: Schweizer Bauernverband (SBV), Brugg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4728,
+                    "label": "CHF 60'000.00, Zuwender/in: Vereinigung der Schweizerischen Milchindustrie, Akteur/in: Schweizer Bauernverband (SBV), Brugg",
                     "type": "allowance",
                     "children": []
                   },
@@ -470,6 +560,18 @@
                   {
                     "id": 4721,
                     "label": "CHF 46'500.00, Zuwender/in: AgorA, Akteur/in: Agri Médias Sàrl, Lausanne",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4730,
+                    "label": "CHF 40'000.00, Zuwender/in: Fromarte, Akteur/in: Schweizer Bauernverband (SBV), Brugg",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4731,
+                    "label": "CHF 15'000.00, Zuwender/in: Arbeitsgemeinschaft Schweizerischer Rinderzüchter, Akteur/in: Schweizer Bauernverband (SBV), Brugg",
                     "type": "allowance",
                     "children": []
                   }
@@ -13041,6 +13143,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "69e10addea1de8e66051ca0a147a81d3aa43050f47655ebab62ea51b5f263328"
+    "data_checksum_sha256": "7652f1bcb4e78051bba3e37246971036d123e3699408a43098607f32bc715fd5"
   }
 }
