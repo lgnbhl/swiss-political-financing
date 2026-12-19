@@ -47,11 +47,14 @@ export;it;votes;31;FALSE;https://politikfinanzierung.efk.admin.ch/api/frontend/l
 export;it;votes;32;TRUE;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/financings/32?with_budget=true;847cfdab461be5da62771b22a233be9ce92a23545d0d46d0978ed26b077b60fc;9512;;
 export;it;votes;32;FALSE;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/financings/32?with_budget=false;59e62705c8617e2f41c289c94226294c4ba8046defe635fa1f260c1964e4da85;9458;;
 export;it;votes;33;TRUE;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/financings/33?with_budget=true;73046fa1bb43a730890dd70642acc2278cd19f01597f5bb112805ff64074859c;9736;;
+export;it;votes;33;FALSE;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/financings/33?with_budget=false;5e7048ee9379d27c626971f8ad1ec4574e8b3b4555f0afae0ee5ab1d235d4bae;7690;;
 export;it;votes;34;TRUE;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/financings/34?with_budget=true;b25c68715f8a68885fa8768c5240f41820e50a4136b8d42d0de85e48cf5f945a;8114;;
 export;it;votes;35;TRUE;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/financings/35?with_budget=true;8a9fe3017d08fb4254afa390d846b1ea41fd3b48406cd652618e1247b1d6acdc;8267;;
 export;it;votes;36;TRUE;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/financings/36?with_budget=true;604af077fef5a276c8e1928c4f39cb4fb19b4f821e38170684cc89128458b7ef;9015;;
+export;it;votes;36;FALSE;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/financings/36?with_budget=false;12d451457565391ced607055862685a4bd48560402cb4dfa445964159251d815;7508;;
 export;it;votes;4;TRUE;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/financings/4?with_budget=true;689b9f2e58a31e0ac0cc9491efb4f13905bbf0462ade838b027763ea7167154a;7298;;
 export;it;votes;4;FALSE;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/financings/4?with_budget=false;845773065b31a7cac7ecc0fa04482183ad79262c7ba4b51238a3e0ec47aaa42d;7245;;
+export;it;votes;40;TRUE;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/financings/40?with_budget=true;5a03c9745fbb1d1389112c6dca95db3267bdbfa3f43172f8bc1e802ffab399b5;7175;;
 export;it;votes;5;TRUE;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/financings/5?with_budget=true;df813113f07c48b857943e5260b1ef22cba6c0667302b9adb4f17f166ba53500;6751;;
 export;it;votes;5;FALSE;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/financings/5?with_budget=false;d1cc8e3adaa6bfc8077f741f398435cf8de310f274917c3e8a5cda5ee41d852a;7091;;
 export;it;votes;6;TRUE;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/financings/6?with_budget=true;073c40d4c219007aa355e514489bd691f11eeada6cbf8b35068db2bb996ae34d;8002;;
@@ -1375,6 +1378,8 @@ form;it;;;;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downl
 form;it;;;;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/campaigns/605/forms/118;4fd0b6e3828842cef30163bafb17d362d0ac89f4c3d59a3e514d17e4ebcdb8ce;9008;605;118
 form;it;;;;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/campaigns/606/forms/131;77a95e7bd0ee644f8a56bdbf045da3868306a29334b9ce980ec6433d628979b4;5479;606;131
 form;it;;;;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/campaigns/606/forms/132;6a5a580bfecfebd41572bce2f0a13f910e3ea777bfd689564c56bbcc5ac01ef6;8867;606;132
+form;it;;;;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/campaigns/606/forms/133;0c40598d196cfafe55bc3c9710852492b4ae26e4f8c9d3770855b9cf8e439eaf;5477;606;133
+form;it;;;;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/campaigns/606/forms/134;7a2917bc5fcc92f5bcaa39f3141ef303c78fb2fe775a2b89e52ac4206dcda4ed;8867;606;134
 form;it;;;;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/campaigns/607/forms/111;1e34a7d0b24e88179432d760e3a03894a7611cf8ea35963316e599b8b385043c;5473;607;111
 form;it;;;;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/campaigns/607/forms/117;2c3b11da190458538516430f7699aecb622bda855906e9f323ef04c8a1560e8a;5488;607;117
 form;it;;;;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/campaigns/608/forms/111;f53ce1763cfbbaeb12fed2992cc954208897f6317d0d3b5aa9fb6e9a6c7bb3f6;5486;608;111
@@ -1411,6 +1416,9 @@ form;it;;;;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downl
 form;it;;;;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/campaigns/624/forms/127;74825743b969a35e5e125865ada995d30606f2ecef1f175ea4ed0507bf73ccea;5510;624;127
 form;it;;;;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/campaigns/624/forms/128;9a69631ae13347ee03496eb7dd6baeca50b373f28d45d400bb2d2361edd2ef30;9060;624;128
 form;it;;;;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/campaigns/625/forms/119;bbb4d6aef0dba0ca9e6c65d70728aed37a5a417462e29f3386d72cb1298221a7;5539;625;119
+form;it;;;;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/campaigns/625/forms/121;03c17050c5ec1542f5db30f0dfe3d99bffbffbfad74118349b227608f601f0bb;5546;625;121
+form;it;;;;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/campaigns/625/forms/122;534b56dac59c994eee13292dfa0ca8de1df35590962e541ab030370e49c26170;8955;625;122
+form;it;;;;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/campaigns/627/forms/147;7632359abe9203d9838a108fda32763605d93c4ecb6a91f424136bd58498dfb9;5491;627;147
 form;it;;;;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/campaigns/63/forms/1;09015af6396bca242f5a6a200edca3e63ed64f402c9a8d9bcef39028bec81be8;5629;63;1
 form;it;;;;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/campaigns/63/forms/2;9adfb472a3f7eb604c93365f16674fc7c39e28a253ccc6c7b9cd016c88af9d23;9261;63;2
 form;it;;;;https://politikfinanzierung.efk.admin.ch/api/frontend/latest/it/downloads/campaigns/63/forms/5;eddf6d7fb3616b000f3f95077549d4efa285fa671055198f4034ea8e07cfe7da;5632;63;5

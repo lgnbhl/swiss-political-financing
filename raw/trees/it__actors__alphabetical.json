@@ -13647,6 +13647,22 @@
                             "campaign_id": 625,
                             "download_path": "/api/frontend/latest/it/downloads/campaigns/625/forms/119",
                             "children": []
+                          },
+                          {
+                            "id": 121,
+                            "label": "Comunicazione del conto finale delle entrate",
+                            "type": "form",
+                            "campaign_id": 625,
+                            "download_path": "/api/frontend/latest/it/downloads/campaigns/625/forms/121",
+                            "children": []
+                          },
+                          {
+                            "id": 122,
+                            "label": "Comunicazione di liberalità superiori a 15 000 franchi (conto finale)",
+                            "type": "form",
+                            "campaign_id": 625,
+                            "download_path": "/api/frontend/latest/it/downloads/campaigns/625/forms/122",
+                            "children": []
                           }
                         ]
                       }
@@ -15795,6 +15811,22 @@
                             "campaign_id": 606,
                             "download_path": "/api/frontend/latest/it/downloads/campaigns/606/forms/132",
                             "children": []
+                          },
+                          {
+                            "id": 133,
+                            "label": "Comunicazione del conto finale delle entrate",
+                            "type": "form",
+                            "campaign_id": 606,
+                            "download_path": "/api/frontend/latest/it/downloads/campaigns/606/forms/133",
+                            "children": []
+                          },
+                          {
+                            "id": 134,
+                            "label": "Comunicazione di liberalità superiori a 15 000 franchi (conto finale)",
+                            "type": "form",
+                            "campaign_id": 606,
+                            "download_path": "/api/frontend/latest/it/downloads/campaigns/606/forms/134",
+                            "children": []
                           }
                         ]
                       }
@@ -17317,6 +17349,28 @@
                 "label": "Finanziamento della campagna elettorale",
                 "type": "financing_category",
                 "children": [
+                  {
+                    "id": 40,
+                    "label": "28.02.2027 Modifica del 19 giugno 2026 della legge federale sull’energia nucleare (LENu)",
+                    "type": "campaign_financing",
+                    "children": [
+                      {
+                        "id": 627,
+                        "label": "Adozione dell'oggetto della votazione popolare",
+                        "type": "campaign",
+                        "children": [
+                          {
+                            "id": 147,
+                            "label": "Comunicazione delle entrate preventivate",
+                            "type": "form",
+                            "campaign_id": 627,
+                            "download_path": "/api/frontend/latest/it/downloads/campaigns/627/forms/147",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
                   {
                     "id": 24,
                     "label": "08.03.2026 200 franchi bastano! (Iniziativa SSR)",
@@ -24737,6 +24791,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "221e3684cd53b59dbb000f37cf1a48b715477253938896fe58e62483d75ce45c"
+    "data_checksum_sha256": "7f4b8838eb1558dad8d551cd474341f3e857ca6fceb906a2ae11fbe9bbc16c55"
   }
 }

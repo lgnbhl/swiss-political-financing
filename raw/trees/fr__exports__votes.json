@@ -2,6 +2,21 @@
   "data": {
     "tree_roots": [
       {
+        "id": 40,
+        "label": "28.02.2027 Modification du 19 juin 2026 de la loi sur l’énergie nucléaire (LENu)",
+        "type": "campaign_financing",
+        "header_text": "2027",
+        "children": [
+          {
+            "id": 2,
+            "label": "Recettes et libéralités budgétées",
+            "type": "download",
+            "download_path": "/api/frontend/latest/fr/downloads/financings/40?with_budget=true",
+            "children": []
+          }
+        ]
+      },
+      {
         "id": 33,
         "label": "29.11.2026 Arrêté fédéral du 19 juin 2026 sur le financement additionnel de l’AVS par le biais d’un relèvement de la TVA",
         "type": "campaign_financing",
@@ -12,6 +27,13 @@
             "label": "Recettes et libéralités budgétées",
             "type": "download",
             "download_path": "/api/frontend/latest/fr/downloads/financings/33?with_budget=true",
+            "children": []
+          },
+          {
+            "id": 3,
+            "label": "Décompte final des recettes et des libéralités",
+            "type": "download",
+            "download_path": "/api/frontend/latest/fr/downloads/financings/33?with_budget=false",
             "children": []
           }
         ]
@@ -54,6 +76,13 @@
             "label": "Recettes et libéralités budgétées",
             "type": "download",
             "download_path": "/api/frontend/latest/fr/downloads/financings/36?with_budget=true",
+            "children": []
+          },
+          {
+            "id": 3,
+            "label": "Décompte final des recettes et des libéralités",
+            "type": "download",
+            "download_path": "/api/frontend/latest/fr/downloads/financings/36?with_budget=false",
             "children": []
           }
         ]
@@ -568,6 +597,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "0a6af40ae9af414ee62377fa4c99a6e2ff4aa44972d6d40b8774f58f81f599e7"
+    "data_checksum_sha256": "9f1f012411c6145bed02ed64c194de18516e07cd0300362951a1e50431fc9f50"
   }
 }

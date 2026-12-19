@@ -14350,6 +14350,28 @@
                 "type": "financing_category",
                 "children": [
                   {
+                    "id": 40,
+                    "label": "28.02.2027 Änderung vom 19. Juni 2026 des Kernenergiegesetzes (KEG)",
+                    "type": "campaign_financing",
+                    "children": [
+                      {
+                        "id": 627,
+                        "label": "Annahme der Abstimmungsvorlage",
+                        "type": "campaign",
+                        "children": [
+                          {
+                            "id": 147,
+                            "label": "Offenlegung der budgetierten Einnahmen",
+                            "type": "form",
+                            "campaign_id": 627,
+                            "download_path": "/api/frontend/latest/de/downloads/campaigns/627/forms/147",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
                     "id": 24,
                     "label": "08.03.2026 200 Franken sind genug! (SRG-Initiative)",
                     "type": "campaign_financing",
@@ -14953,6 +14975,22 @@
                             "type": "form",
                             "campaign_id": 625,
                             "download_path": "/api/frontend/latest/de/downloads/campaigns/625/forms/119",
+                            "children": []
+                          },
+                          {
+                            "id": 121,
+                            "label": "Offenlegung der Schlussrechnung über die Einnahmen",
+                            "type": "form",
+                            "campaign_id": 625,
+                            "download_path": "/api/frontend/latest/de/downloads/campaigns/625/forms/121",
+                            "children": []
+                          },
+                          {
+                            "id": 122,
+                            "label": "Offenlegung von Zuwendungen über 15 000 Franken (Schlussrechnung)",
+                            "type": "form",
+                            "campaign_id": 625,
+                            "download_path": "/api/frontend/latest/de/downloads/campaigns/625/forms/122",
                             "children": []
                           }
                         ]
@@ -16976,6 +17014,22 @@
                             "type": "form",
                             "campaign_id": 606,
                             "download_path": "/api/frontend/latest/de/downloads/campaigns/606/forms/132",
+                            "children": []
+                          },
+                          {
+                            "id": 133,
+                            "label": "Offenlegung der Schlussrechnung über die Einnahmen",
+                            "type": "form",
+                            "campaign_id": 606,
+                            "download_path": "/api/frontend/latest/de/downloads/campaigns/606/forms/133",
+                            "children": []
+                          },
+                          {
+                            "id": 134,
+                            "label": "Offenlegung von Zuwendungen über 15 000 Franken (Schlussrechnung)",
+                            "type": "form",
+                            "campaign_id": 606,
+                            "download_path": "/api/frontend/latest/de/downloads/campaigns/606/forms/134",
                             "children": []
                           }
                         ]
@@ -24737,6 +24791,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "4cf89205d5a293879afc0f6b91fbc5c3eb2e590fd3e5ae21867a0da09d5045ae"
+    "data_checksum_sha256": "caddb3ca3bd581335dc679560e895d8d7f1c17092848f36ff554a7ff86627722"
   }
 }

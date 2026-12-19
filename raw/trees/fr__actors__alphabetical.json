@@ -15729,6 +15729,22 @@
                             "campaign_id": 606,
                             "download_path": "/api/frontend/latest/fr/downloads/campaigns/606/forms/132",
                             "children": []
+                          },
+                          {
+                            "id": 133,
+                            "label": "Déclaration du décompte final des recettes",
+                            "type": "form",
+                            "campaign_id": 606,
+                            "download_path": "/api/frontend/latest/fr/downloads/campaigns/606/forms/133",
+                            "children": []
+                          },
+                          {
+                            "id": 134,
+                            "label": "Déclaration de libéralités supérieures à 15 000 francs (décompte final)",
+                            "type": "form",
+                            "campaign_id": 606,
+                            "download_path": "/api/frontend/latest/fr/downloads/campaigns/606/forms/134",
+                            "children": []
                           }
                         ]
                       }
@@ -15854,6 +15870,22 @@
                             "type": "form",
                             "campaign_id": 625,
                             "download_path": "/api/frontend/latest/fr/downloads/campaigns/625/forms/119",
+                            "children": []
+                          },
+                          {
+                            "id": 121,
+                            "label": "Déclaration du décompte final des recettes",
+                            "type": "form",
+                            "campaign_id": 625,
+                            "download_path": "/api/frontend/latest/fr/downloads/campaigns/625/forms/121",
+                            "children": []
+                          },
+                          {
+                            "id": 122,
+                            "label": "Déclaration de libéralités supérieures à 15 000 francs (décompte final)",
+                            "type": "form",
+                            "campaign_id": 625,
+                            "download_path": "/api/frontend/latest/fr/downloads/campaigns/625/forms/122",
                             "children": []
                           }
                         ]
@@ -17059,6 +17091,28 @@
                 "label": "Financement des campagnes",
                 "type": "financing_category",
                 "children": [
+                  {
+                    "id": 40,
+                    "label": "28.02.2027 Modification du 19 juin 2026 de la loi sur l’énergie nucléaire (LENu)",
+                    "type": "campaign_financing",
+                    "children": [
+                      {
+                        "id": 627,
+                        "label": "Adoption de l'objet de la votation populaire",
+                        "type": "campaign",
+                        "children": [
+                          {
+                            "id": 147,
+                            "label": "Déclaration des recettes budgétées",
+                            "type": "form",
+                            "campaign_id": 627,
+                            "download_path": "/api/frontend/latest/fr/downloads/campaigns/627/forms/147",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
                   {
                     "id": 24,
                     "label": "08.03.2026 200 francs, ça suffit ! (initiative SSR)",
@@ -24737,6 +24791,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "7caa943a915c60ae14fb241bbdeff2d5a36868ff66a521e364590bd666747595"
+    "data_checksum_sha256": "a1efaf59511619f16b41b51ea6e47f41c4fbe45dcb200ea3edc4651988f42c0e"
   }
 }

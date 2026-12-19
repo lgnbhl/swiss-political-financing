@@ -22378,6 +22378,28 @@
                     "type": "financing_category",
                     "children": [
                       {
+                        "id": 40,
+                        "label": "28.02.2027 Änderung vom 19. Juni 2026 des Kernenergiegesetzes (KEG)",
+                        "type": "campaign_financing",
+                        "children": [
+                          {
+                            "id": 627,
+                            "label": "Annahme der Abstimmungsvorlage",
+                            "type": "campaign",
+                            "children": [
+                              {
+                                "id": 147,
+                                "label": "Offenlegung der budgetierten Einnahmen",
+                                "type": "form",
+                                "campaign_id": 627,
+                                "download_path": "/api/frontend/latest/de/downloads/campaigns/627/forms/147",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
                         "id": 24,
                         "label": "08.03.2026 200 Franken sind genug! (SRG-Initiative)",
                         "type": "campaign_financing",
@@ -22981,6 +23003,22 @@
                                 "type": "form",
                                 "campaign_id": 625,
                                 "download_path": "/api/frontend/latest/de/downloads/campaigns/625/forms/119",
+                                "children": []
+                              },
+                              {
+                                "id": 121,
+                                "label": "Offenlegung der Schlussrechnung über die Einnahmen",
+                                "type": "form",
+                                "campaign_id": 625,
+                                "download_path": "/api/frontend/latest/de/downloads/campaigns/625/forms/121",
+                                "children": []
+                              },
+                              {
+                                "id": 122,
+                                "label": "Offenlegung von Zuwendungen über 15 000 Franken (Schlussrechnung)",
+                                "type": "form",
+                                "campaign_id": 625,
+                                "download_path": "/api/frontend/latest/de/downloads/campaigns/625/forms/122",
                                 "children": []
                               }
                             ]
@@ -24196,6 +24234,22 @@
                                 "campaign_id": 606,
                                 "download_path": "/api/frontend/latest/de/downloads/campaigns/606/forms/132",
                                 "children": []
+                              },
+                              {
+                                "id": 133,
+                                "label": "Offenlegung der Schlussrechnung über die Einnahmen",
+                                "type": "form",
+                                "campaign_id": 606,
+                                "download_path": "/api/frontend/latest/de/downloads/campaigns/606/forms/133",
+                                "children": []
+                              },
+                              {
+                                "id": 134,
+                                "label": "Offenlegung von Zuwendungen über 15 000 Franken (Schlussrechnung)",
+                                "type": "form",
+                                "campaign_id": 606,
+                                "download_path": "/api/frontend/latest/de/downloads/campaigns/606/forms/134",
+                                "children": []
                               }
                             ]
                           }
@@ -25171,6 +25225,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "6edd982b30a2c1876edd502c46435849233710b0719d73d2e3b05f0dad62d5e5"
+    "data_checksum_sha256": "0f386722ad626cfebba4004bc7169f3f370a0a1a6a306a2171d455fc5d753c94"
   }
 }
