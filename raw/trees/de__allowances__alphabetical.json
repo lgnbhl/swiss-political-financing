@@ -29,7 +29,28 @@
             "id": 40,
             "label": "28.02.2027 Änderung vom 19. Juni 2026 des Kernenergiegesetzes (KEG)",
             "type": "campaign_financing",
-            "children": []
+            "children": [
+              {
+                "id": 1,
+                "label": "Budgetzahlen",
+                "type": "budget",
+                "children": [
+                  {
+                    "id": 1,
+                    "label": "juristische Person oder Personengesellschaft",
+                    "type": "donor",
+                    "children": [
+                      {
+                        "id": 4757,
+                        "label": "Zuwender/in: economiesuisse, Akteur/in: Schweizerische Volkspartei (SVP), Bern",
+                        "type": "allowance",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           },
           {
             "id": 41,
@@ -155,6 +176,18 @@
                       {
                         "id": 4750,
                         "label": "Zuwender/in: Schweizerischer Verband des Personals öffentlicher Dienste (VPOD), Akteur/in: Schweizerischer Verband des Personals öffentlicher Dienste (V.P.O.D.), Zürich",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4760,
+                        "label": "Zuwender/in: Swiss Life AG, Akteur/in: Schweizerische Volkspartei (SVP), Bern",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4761,
+                        "label": "Zuwender/in: Swissmem, Akteur/in: Schweizerische Volkspartei (SVP), Bern",
                         "type": "allowance",
                         "children": []
                       }
@@ -353,6 +386,12 @@
                       {
                         "id": 4723,
                         "label": "Zuwender/in: Economiesuisse, Akteur/in: Swissmem, Zürich",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4751,
+                        "label": "Zuwender/in: Kantonale St.Gallische Winkelriedstiftung, Akteur/in: Offiziersgesellschaft des Kantons St.Gallen, St. Gallen",
                         "type": "allowance",
                         "children": []
                       }
@@ -13865,6 +13904,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "a80222d3599fe9f2ace0164283fca56dcea68a79c90ad97c23bf1031edd2e7db"
+    "data_checksum_sha256": "122be201ca06b71a2f6b7cca1684ea96cce81f9e5f966305395e5cacbeb2cd7e"
   }
 }

@@ -10917,6 +10917,22 @@
                             "campaign_id": 617,
                             "download_path": "/api/frontend/latest/fr/downloads/campaigns/617/forms/132",
                             "children": []
+                          },
+                          {
+                            "id": 133,
+                            "label": "Déclaration du décompte final des recettes",
+                            "type": "form",
+                            "campaign_id": 617,
+                            "download_path": "/api/frontend/latest/fr/downloads/campaigns/617/forms/133",
+                            "children": []
+                          },
+                          {
+                            "id": 134,
+                            "label": "Déclaration de libéralités supérieures à 15 000 francs (décompte final)",
+                            "type": "form",
+                            "campaign_id": 617,
+                            "download_path": "/api/frontend/latest/fr/downloads/campaigns/617/forms/134",
+                            "children": []
                           }
                         ]
                       }
@@ -16355,6 +16371,36 @@
                 "type": "financing_category",
                 "children": [
                   {
+                    "id": 40,
+                    "label": "28.02.2027 Modification du 19 juin 2026 de la loi sur l’énergie nucléaire (LENu)",
+                    "type": "campaign_financing",
+                    "children": [
+                      {
+                        "id": 632,
+                        "label": "Adoption de l'objet de la votation populaire",
+                        "type": "campaign",
+                        "children": [
+                          {
+                            "id": 147,
+                            "label": "Déclaration des recettes budgétées",
+                            "type": "form",
+                            "campaign_id": 632,
+                            "download_path": "/api/frontend/latest/fr/downloads/campaigns/632/forms/147",
+                            "children": []
+                          },
+                          {
+                            "id": 148,
+                            "label": "Déclaration de libéralités supérieures à 15 000 francs",
+                            "type": "form",
+                            "campaign_id": 632,
+                            "download_path": "/api/frontend/latest/fr/downloads/campaigns/632/forms/148",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
                     "id": 33,
                     "label": "29.11.2026 Arrêté fédéral du 19 juin 2026 sur le financement additionnel de l’AVS par le biais d’un relèvement de la TVA",
                     "type": "campaign_financing",
@@ -16378,6 +16424,22 @@
                             "type": "form",
                             "campaign_id": 609,
                             "download_path": "/api/frontend/latest/fr/downloads/campaigns/609/forms/120",
+                            "children": []
+                          },
+                          {
+                            "id": 121,
+                            "label": "Déclaration du décompte final des recettes",
+                            "type": "form",
+                            "campaign_id": 609,
+                            "download_path": "/api/frontend/latest/fr/downloads/campaigns/609/forms/121",
+                            "children": []
+                          },
+                          {
+                            "id": 122,
+                            "label": "Déclaration de libéralités supérieures à 15 000 francs (décompte final)",
+                            "type": "form",
+                            "campaign_id": 609,
+                            "download_path": "/api/frontend/latest/fr/downloads/campaigns/609/forms/122",
                             "children": []
                           }
                         ]
@@ -24791,6 +24853,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "a1efaf59511619f16b41b51ea6e47f41c4fbe45dcb200ea3edc4651988f42c0e"
+    "data_checksum_sha256": "e59d37e429ba72861c4b39b10fd8ee79d4d7c190d4270bac5e6cdbd89cad5769"
   }
 }

@@ -29,7 +29,28 @@
             "id": 40,
             "label": "28.02.2027 Modification du 19 juin 2026 de la loi sur l’énergie nucléaire (LENu)",
             "type": "campaign_financing",
-            "children": []
+            "children": [
+              {
+                "id": 1,
+                "label": "Montants budgétés",
+                "type": "budget",
+                "children": [
+                  {
+                    "id": 1,
+                    "label": "personne morale ou société de personnes",
+                    "type": "donor",
+                    "children": [
+                      {
+                        "id": 4757,
+                        "label": "Donateur/trice: economiesuisse, Acteur/trice: Union Démocratique du Centre (UDC), Bern",
+                        "type": "allowance",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           },
           {
             "id": 41,
@@ -155,6 +176,18 @@
                       {
                         "id": 4750,
                         "label": "Donateur/trice: Schweizerischer Verband des Personals öffentlicher Dienste (VPOD), Acteur/trice: Syndicat suisse des services publics (SSP), Zurich",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4760,
+                        "label": "Donateur/trice: Swiss Life AG, Acteur/trice: Union Démocratique du Centre (UDC), Bern",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4761,
+                        "label": "Donateur/trice: Swissmem, Acteur/trice: Union Démocratique du Centre (UDC), Bern",
                         "type": "allowance",
                         "children": []
                       }
@@ -353,6 +386,12 @@
                       {
                         "id": 4723,
                         "label": "Donateur/trice: Economiesuisse, Acteur/trice: Swissmem, Zürich",
+                        "type": "allowance",
+                        "children": []
+                      },
+                      {
+                        "id": 4751,
+                        "label": "Donateur/trice: Kantonale St.Gallische Winkelriedstiftung, Acteur/trice: Offiziersgesellschaft des Kantons St.Gallen, St. Gallen",
                         "type": "allowance",
                         "children": []
                       }
@@ -13865,6 +13904,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "f93dfd1f5a8bbc4c29aa2d832fbabdd9f0b4f7adcdb67a7cc1c35519423d8f25"
+    "data_checksum_sha256": "a86994c9d65e4ba4e656c348b6d200565563e5ee34beb4781aa1552a7ac86dd2"
   }
 }

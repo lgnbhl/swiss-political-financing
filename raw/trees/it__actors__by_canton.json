@@ -8087,6 +8087,22 @@
                                 "campaign_id": 617,
                                 "download_path": "/api/frontend/latest/it/downloads/campaigns/617/forms/132",
                                 "children": []
+                              },
+                              {
+                                "id": 133,
+                                "label": "Comunicazione del conto finale delle entrate",
+                                "type": "form",
+                                "campaign_id": 617,
+                                "download_path": "/api/frontend/latest/it/downloads/campaigns/617/forms/133",
+                                "children": []
+                              },
+                              {
+                                "id": 134,
+                                "label": "Comunicazione di liberalità superiori a 15 000 franchi (conto finale)",
+                                "type": "form",
+                                "campaign_id": 617,
+                                "download_path": "/api/frontend/latest/it/downloads/campaigns/617/forms/134",
+                                "children": []
                               }
                             ]
                           }
@@ -23364,6 +23380,36 @@
                     "type": "financing_category",
                     "children": [
                       {
+                        "id": 40,
+                        "label": "28.02.2027 Modifica del 19 giugno 2026 della legge federale sull’energia nucleare (LENu)",
+                        "type": "campaign_financing",
+                        "children": [
+                          {
+                            "id": 632,
+                            "label": "Adozione dell'oggetto della votazione popolare",
+                            "type": "campaign",
+                            "children": [
+                              {
+                                "id": 147,
+                                "label": "Comunicazione delle entrate preventivate",
+                                "type": "form",
+                                "campaign_id": 632,
+                                "download_path": "/api/frontend/latest/it/downloads/campaigns/632/forms/147",
+                                "children": []
+                              },
+                              {
+                                "id": 148,
+                                "label": "Comunicazione di liberalità superiori a 15 000 franchi",
+                                "type": "form",
+                                "campaign_id": 632,
+                                "download_path": "/api/frontend/latest/it/downloads/campaigns/632/forms/148",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
                         "id": 33,
                         "label": "29.11.2026 Decreto federale del 19 giugno 2026 sul finanziamento supplementare dell’AVS mediante l’aumento dell’imposta sul valore aggiunto",
                         "type": "campaign_financing",
@@ -23387,6 +23433,22 @@
                                 "type": "form",
                                 "campaign_id": 609,
                                 "download_path": "/api/frontend/latest/it/downloads/campaigns/609/forms/120",
+                                "children": []
+                              },
+                              {
+                                "id": 121,
+                                "label": "Comunicazione del conto finale delle entrate",
+                                "type": "form",
+                                "campaign_id": 609,
+                                "download_path": "/api/frontend/latest/it/downloads/campaigns/609/forms/121",
+                                "children": []
+                              },
+                              {
+                                "id": 122,
+                                "label": "Comunicazione di liberalità superiori a 15 000 franchi (conto finale)",
+                                "type": "form",
+                                "campaign_id": 609,
+                                "download_path": "/api/frontend/latest/it/downloads/campaigns/609/forms/122",
                                 "children": []
                               }
                             ]
@@ -25225,6 +25287,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "780db1fc5c8cb68b3db6abec2210aaa09c745afc950dc61ee84722a1ab5fcb3e"
+    "data_checksum_sha256": "69c80631bac9a4226d40b325680d01dab013691c5f7354f266cd282a7e86488e"
   }
 }

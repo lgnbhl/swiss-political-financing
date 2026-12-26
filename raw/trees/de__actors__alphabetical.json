@@ -11175,6 +11175,22 @@
                             "campaign_id": 617,
                             "download_path": "/api/frontend/latest/de/downloads/campaigns/617/forms/132",
                             "children": []
+                          },
+                          {
+                            "id": 133,
+                            "label": "Offenlegung der Schlussrechnung über die Einnahmen",
+                            "type": "form",
+                            "campaign_id": 617,
+                            "download_path": "/api/frontend/latest/de/downloads/campaigns/617/forms/133",
+                            "children": []
+                          },
+                          {
+                            "id": 134,
+                            "label": "Offenlegung von Zuwendungen über 15 000 Franken (Schlussrechnung)",
+                            "type": "form",
+                            "campaign_id": 617,
+                            "download_path": "/api/frontend/latest/de/downloads/campaigns/617/forms/134",
+                            "children": []
                           }
                         ]
                       }
@@ -13045,6 +13061,36 @@
                 "type": "financing_category",
                 "children": [
                   {
+                    "id": 40,
+                    "label": "28.02.2027 Änderung vom 19. Juni 2026 des Kernenergiegesetzes (KEG)",
+                    "type": "campaign_financing",
+                    "children": [
+                      {
+                        "id": 632,
+                        "label": "Annahme der Abstimmungsvorlage",
+                        "type": "campaign",
+                        "children": [
+                          {
+                            "id": 147,
+                            "label": "Offenlegung der budgetierten Einnahmen",
+                            "type": "form",
+                            "campaign_id": 632,
+                            "download_path": "/api/frontend/latest/de/downloads/campaigns/632/forms/147",
+                            "children": []
+                          },
+                          {
+                            "id": 148,
+                            "label": "Offenlegung von Zuwendungen über 15 000 Franken",
+                            "type": "form",
+                            "campaign_id": 632,
+                            "download_path": "/api/frontend/latest/de/downloads/campaigns/632/forms/148",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
                     "id": 33,
                     "label": "29.11.2026 Bundesbeschluss vom 19. Juni 2026 über die Zusatzfinanzierung der AHV durch eine Erhöhung der Mehrwertsteuer",
                     "type": "campaign_financing",
@@ -13068,6 +13114,22 @@
                             "type": "form",
                             "campaign_id": 609,
                             "download_path": "/api/frontend/latest/de/downloads/campaigns/609/forms/120",
+                            "children": []
+                          },
+                          {
+                            "id": 121,
+                            "label": "Offenlegung der Schlussrechnung über die Einnahmen",
+                            "type": "form",
+                            "campaign_id": 609,
+                            "download_path": "/api/frontend/latest/de/downloads/campaigns/609/forms/121",
+                            "children": []
+                          },
+                          {
+                            "id": 122,
+                            "label": "Offenlegung von Zuwendungen über 15 000 Franken (Schlussrechnung)",
+                            "type": "form",
+                            "campaign_id": 609,
+                            "download_path": "/api/frontend/latest/de/downloads/campaigns/609/forms/122",
                             "children": []
                           }
                         ]
@@ -24791,6 +24853,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "caddb3ca3bd581335dc679560e895d8d7f1c17092848f36ff554a7ff86627722"
+    "data_checksum_sha256": "afaaf7e52d603e9bd6eb94f3793e6fd133fb4f1031500205c1b9a6f56e6e6d03"
   }
 }

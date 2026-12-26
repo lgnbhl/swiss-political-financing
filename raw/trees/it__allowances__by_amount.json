@@ -29,7 +29,21 @@
             "id": 40,
             "label": "28.02.2027 Modifica del 19 giugno 2026 della legge federale sull’energia nucleare (LENu)",
             "type": "campaign_financing",
-            "children": []
+            "children": [
+              {
+                "id": 1,
+                "label": "Importi preventivati",
+                "type": "budget",
+                "children": [
+                  {
+                    "id": 4757,
+                    "label": "CHF 350'000.00, Donatore/trice: economiesuisse, Attore/trice: Unione Democratica di Centro (UDC), Bern",
+                    "type": "allowance",
+                    "children": []
+                  }
+                ]
+              }
+            ]
           },
           {
             "id": 41,
@@ -133,6 +147,18 @@
                 "label": "Importi finali",
                 "type": "budget",
                 "children": [
+                  {
+                    "id": 4760,
+                    "label": "CHF 75'000.00, Donatore/trice: Swiss Life AG, Attore/trice: Unione Democratica di Centro (UDC), Bern",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4761,
+                    "label": "CHF 50'000.00, Donatore/trice: Swissmem, Attore/trice: Unione Democratica di Centro (UDC), Bern",
+                    "type": "allowance",
+                    "children": []
+                  },
                   {
                     "id": 4750,
                     "label": "CHF 21'868.94, Donatore/trice: Schweizerischer Verband des Personals öffentlicher Dienste (VPOD), Attore/trice: Sindacato svizzero dei servizi pubblici (SSP), Zurigo",
@@ -299,6 +325,12 @@
                   {
                     "id": 4723,
                     "label": "CHF 250'000.00, Donatore/trice: Economiesuisse, Attore/trice: Swissmem, Zürich",
+                    "type": "allowance",
+                    "children": []
+                  },
+                  {
+                    "id": 4751,
+                    "label": "CHF 100'000.00, Donatore/trice: Kantonale St.Gallische Winkelriedstiftung, Attore/trice: Offiziersgesellschaft des Kantons St.Gallen, St. Gallen",
                     "type": "allowance",
                     "children": []
                   }
@@ -13200,6 +13232,6 @@
   },
   "meta": {
     "powered_by": "Sitrox",
-    "data_checksum_sha256": "ae3914e87394053141eb603002fc001e25450bc8c369af6a99b490e3071ea8a6"
+    "data_checksum_sha256": "36b37e92cb01c7b54938d214ba46caed7428c2e1712908ae4f6ef397b6e468e5"
   }
 }
